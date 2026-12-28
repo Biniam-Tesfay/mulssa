@@ -1,0 +1,2197 @@
+<!DOCTYPE html>
+<html lang="am" dir="ltr">
+<head>
+  <!-- Viewport configuration for responsive mobile and desktop layouts -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Biniam Tesfay Gebreslase (ቢንያም ተስፋይ ገብረስላሴ): MULSSA Presidential Campaign (2019 E.C.)</title>
+  <!-- Google Fonts for Ethiopic script, modern Latin UI copy, and ceremonial display headings -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Ethiopic:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --navy-950: #050d1a;
+      --navy-900: #0a192f;
+      --navy-800: #112647;
+      --navy-700: #193663;
+      --slate-200: #e2e8f0;
+      --slate-300: #cbd5e1;
+      --slate-400: #94a3b8;
+      --slate-100: #f1f5f9;
+      --white: #ffffff;
+      --gold-500: #d4af37;
+      --gold-400: #e5c158;
+      --gold-300: #f3dc8c;
+      --gold-200: #faecc0;
+      --gold-glow: rgba(212, 175, 55, 0.22);
+      --gold-soft: rgba(212, 175, 55, 0.10);
+      --border-subtle: rgba(212, 175, 55, 0.24);
+      --border-strong: rgba(212, 175, 55, 0.55);
+      --emerald-400: #34d399;
+      --radius-sm: 10px;
+      --radius-md: 16px;
+      --radius-lg: 22px;
+      --shadow-card: 0 18px 40px -18px rgba(0, 0, 0, 0.65);
+      --transition: 220ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      overflow-x: hidden;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      min-height: 100vh;
+      overflow-x: hidden;
+      background:
+        radial-gradient(circle at 50% 0%, rgba(25, 54, 99, 0.55) 0%, rgba(10, 25, 47, 0.94) 48%, var(--navy-950) 100%);
+      color: var(--slate-100);
+      font-family: "Plus Jakarta Sans", "GeezAble", "Geez Able", "Noto Sans Ethiopic", system-ui, -apple-system, sans-serif;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Generous line height and zero letter-spacing distortion for Ethiopic script */
+    body.lang-am {
+      font-family: "GeezAble", "Geez Able", "Noto Sans Ethiopic", "Plus Jakarta Sans", system-ui, sans-serif;
+      line-height: 1.85;
+      letter-spacing: 0;
+    }
+
+    body.lang-am h1,
+    body.lang-am h2,
+    body.lang-am h3,
+    body.lang-am h4,
+    body.lang-am .btn,
+    body.lang-am .pillar-toggle-btn,
+    body.lang-am .section-kicker,
+    body.lang-am .form-label {
+      line-height: 1.55;
+      letter-spacing: 0;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 0 18px;
+    }
+
+    /* Sticky Top Header */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      background: rgba(5, 13, 26, 0.86);
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+      min-height: 60px;
+      padding: 8px 0;
+    }
+
+    .brand-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      color: var(--white);
+      min-width: 0;
+      flex: 1 1 180px;
+    }
+
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+      min-width: 0;
+    }
+
+    .brand-title {
+      font-family: "Plus Jakarta Sans", "GeezAble", "Geez Able", "Noto Sans Ethiopic", sans-serif;
+      font-weight: 700;
+      font-size: 0.92rem;
+      letter-spacing: 0.03em;
+      color: var(--gold-300);
+      line-height: 1.3;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .brand-sub {
+      font-size: 0.72rem;
+      color: var(--slate-300);
+      line-height: 1.35;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    /* Language Switcher */
+    .lang-toggle {
+      display: inline-flex;
+      align-items: center;
+      background: var(--navy-800);
+      border: 1px solid var(--border-subtle);
+      border-radius: 999px;
+      padding: 2px;
+      flex-shrink: 0;
+    }
+
+    .lang-btn {
+      appearance: none;
+      border: 0;
+      background: transparent;
+      color: var(--slate-300);
+      font-family: "GeezAble", "Geez Able", "Noto Sans Ethiopic", "Plus Jakarta Sans", sans-serif;
+      font-size: 0.78rem;
+      font-weight: 700;
+      padding: 6px 11px;
+      min-height: 34px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: background var(--transition), color var(--transition);
+      white-space: nowrap;
+    }
+
+    .lang-btn[aria-pressed="true"] {
+      background: linear-gradient(135deg, var(--gold-400), var(--gold-500));
+      color: var(--navy-950);
+      box-shadow: 0 2px 10px rgba(212, 175, 55, 0.35);
+    }
+
+    /* Language Switch Status Toast & Smooth Crossfade */
+    .lang-toast {
+      position: fixed;
+      top: 68px;
+      left: 50%;
+      z-index: 60;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      max-width: calc(100vw - 32px);
+      padding: 7px 14px;
+      border-radius: 999px;
+      background: rgba(10, 25, 47, 0.94);
+      border: 1px solid var(--border-subtle);
+      color: var(--slate-200);
+      font-size: 0.8rem;
+      font-weight: 600;
+      box-shadow: 0 8px 22px rgba(0, 0, 0, 0.45);
+      opacity: 0;
+      transform: translate(-50%, -6px);
+      pointer-events: none;
+      transition: opacity 220ms ease, transform 220ms ease;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .lang-toast.is-visible {
+      opacity: 1;
+      transform: translate(-50%, 0);
+    }
+
+    .lang-toast-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--gold-400);
+      flex-shrink: 0;
+    }
+
+    .lang-toast-dismiss {
+      appearance: none;
+      border: 0;
+      background: transparent;
+      color: var(--slate-400);
+      font-size: 0.95rem;
+      line-height: 1;
+      padding: 0 2px;
+      cursor: pointer;
+      pointer-events: auto;
+    }
+
+    .lang-toast-dismiss:hover {
+      color: var(--white);
+    }
+
+    .translatable {
+      transition: opacity 220ms ease;
+    }
+
+    body.lang-switching .translatable {
+      animation: langCrossfade 300ms ease;
+    }
+
+    @keyframes langCrossfade {
+      0% {
+        opacity: 0.35;
+      }
+      100% {
+        opacity: 1;
+      }
+    }
+
+    /* Single-Ring Antique Gold Torch Emblems */
+    .torch-emblem {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 50%;
+      background: radial-gradient(circle at 50% 35%, rgba(212, 175, 55, 0.18), rgba(10, 25, 47, 0.96) 72%);
+      border: 1.5px solid var(--border-strong);
+      box-shadow: 0 0 28px var(--gold-glow), inset 0 0 18px rgba(212, 175, 55, 0.14);
+      flex-shrink: 0;
+    }
+
+    .torch-emblem--sm {
+      width: 44px;
+      height: 44px;
+      padding: 6px;
+    }
+
+    .torch-emblem--hero {
+      width: 126px;
+      height: 126px;
+      padding: 14px;
+      box-shadow: 0 0 42px rgba(212, 175, 55, 0.28), inset 0 0 24px rgba(212, 175, 55, 0.16);
+    }
+
+    .torch-emblem--counter {
+      width: 58px;
+      height: 58px;
+      padding: 8px;
+    }
+
+    .torch-emblem svg {
+      width: 100%;
+      height: 100%;
+      display: block;
+      overflow: visible;
+    }
+
+    /* Hero Section */
+    .hero {
+      padding: 24px 0 32px;
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .hero-panel {
+      background: linear-gradient(155deg, rgba(17, 38, 71, 0.92), rgba(7, 18, 36, 0.97));
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-lg);
+      padding: 24px 18px;
+      box-shadow: var(--shadow-card);
+      text-align: center;
+      width: 100%;
+    }
+
+    @media (min-width: 768px) {
+      .hero-panel {
+        padding: 36px 36px;
+        text-align: left;
+      }
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 18px;
+      align-items: center;
+    }
+
+    @media (min-width: 768px) {
+      .hero-grid {
+        grid-template-columns: auto minmax(0, 1fr);
+        gap: 32px;
+      }
+    }
+
+    .hero-emblem-slot {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .hero-content {
+      min-width: 0;
+    }
+
+    .role-badge {
+      display: inline-flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      align-items: center;
+      gap: 6px;
+      max-width: 100%;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: var(--gold-soft);
+      border: 1px solid var(--border-strong);
+      color: var(--gold-300);
+      font-size: 0.82rem;
+      font-weight: 700;
+      margin-bottom: 14px;
+    }
+
+    .hero-name-en {
+      margin: 0;
+      font-family: "Plus Jakarta Sans", "GeezAble", "Geez Able", "Noto Sans Ethiopic", sans-serif;
+      font-size: clamp(1.45rem, 4.4vw, 2.4rem);
+      font-weight: 800;
+      letter-spacing: -0.01em;
+      color: var(--white);
+      line-height: 1.28;
+      word-break: break-word;
+    }
+    body.lang-am .hero-name-en {
+      font-family: "GeezAble", "Geez Able", "Noto Sans Ethiopic", "Plus Jakarta Sans", sans-serif;
+      letter-spacing: 0;
+      font-weight: 700;
+    }
+
+    .hero-name-am {
+      margin: 6px 0 14px;
+      font-family: "Noto Sans Ethiopic", sans-serif;
+      font-size: clamp(1.2rem, 3.6vw, 1.85rem);
+      font-weight: 800;
+      color: var(--gold-300);
+      line-height: 1.45;
+    }
+
+    .credentials-pill {
+      display: inline-flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      align-items: center;
+      gap: 8px;
+      max-width: 100%;
+      padding: 8px 16px;
+      border-radius: var(--radius-sm);
+      background: rgba(5, 13, 26, 0.72);
+      border: 1px solid var(--border-subtle);
+      color: var(--slate-200);
+      font-size: 0.9rem;
+      font-weight: 500;
+      margin-bottom: 16px;
+    }
+
+    /* Uniform CGPA styling matching surrounding credentials text with no glow or gold boost */
+    .credentials-pill .cgpa-text {
+      color: inherit;
+      font-weight: inherit;
+      text-shadow: none;
+    }
+
+    .hero-slogan {
+      max-width: 720px;
+      margin: 0 0 22px;
+      font-size: clamp(0.98rem, 2.1vw, 1.14rem);
+      font-weight: 500;
+      color: var(--slate-200);
+      line-height: 1.78;
+    }
+
+    @media (max-width: 767px) {
+      .hero-slogan {
+        margin-left: auto;
+        margin-right: auto;
+      }
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
+    }
+
+    @media (min-width: 768px) {
+      .hero-actions {
+        justify-content: flex-start;
+      }
+    }
+
+    /* Buttons */
+    .btn {
+      appearance: none;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      min-height: 46px;
+      padding: 11px 20px;
+      border-radius: var(--radius-sm);
+      font-family: "Plus Jakarta Sans", "GeezAble", "Geez Able", "Noto Sans Ethiopic", sans-serif;
+      font-size: 0.94rem;
+      font-weight: 700;
+      text-decoration: none;
+      cursor: pointer;
+      transition: transform var(--transition), box-shadow var(--transition), background var(--transition), border-color var(--transition);
+    }
+
+    .btn:active {
+      transform: scale(0.985);
+    }
+
+    .btn-gold {
+      border: 1px solid var(--gold-300);
+      background: linear-gradient(135deg, var(--gold-300), var(--gold-500));
+      color: var(--navy-950);
+      box-shadow: 0 8px 24px rgba(212, 175, 55, 0.28);
+    }
+
+    .btn-gold:hover {
+      box-shadow: 0 12px 28px rgba(212, 175, 55, 0.42);
+      filter: brightness(1.04);
+    }
+
+    .btn-outline {
+      border: 1px solid var(--border-strong);
+      background: rgba(17, 38, 71, 0.72);
+      color: var(--gold-200);
+    }
+
+    .btn-outline:hover {
+      background: rgba(25, 54, 99, 0.92);
+      border-color: var(--gold-400);
+    }
+
+    /* Sections */
+    .section {
+      padding: 40px 0;
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .section:last-of-type {
+      border-bottom: 0;
+    }
+
+    .section-header {
+      margin-bottom: 24px;
+    }
+
+    .section-kicker {
+      display: inline-block;
+      font-size: 0.8rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      color: var(--gold-400);
+      margin-bottom: 6px;
+    }
+
+    .section-title {
+      margin: 0 0 8px;
+      font-size: clamp(1.35rem, 3.2vw, 1.85rem);
+      font-weight: 800;
+      color: var(--white);
+      line-height: 1.3;
+    }
+
+    .section-lead {
+      margin: 0;
+      color: var(--slate-300);
+      font-size: 0.98rem;
+      line-height: 1.78;
+      max-width: 780px;
+    }
+
+    /* About Candidate Section ("Who Is Biniam Tesfay?") */
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 18px;
+    }
+
+    @media (min-width: 820px) {
+      .about-grid {
+        grid-template-columns: 1.05fr 1.15fr;
+        gap: 24px;
+        align-items: stretch;
+      }
+    }
+
+    .about-story-card {
+      background: linear-gradient(155deg, rgba(17, 38, 71, 0.90), rgba(7, 18, 36, 0.97));
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-lg);
+      padding: 24px 22px;
+      box-shadow: var(--shadow-card);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 18px;
+    }
+
+    .about-quote {
+      margin: 0;
+      padding: 14px 16px;
+      border-left: 3px solid var(--gold-400);
+      background: var(--gold-soft);
+      border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+      color: var(--gold-200);
+      font-size: 0.96rem;
+      font-weight: 600;
+      line-height: 1.72;
+    }
+
+    .about-bio {
+      margin: 0;
+      color: var(--slate-200);
+      font-size: 0.95rem;
+      line-height: 1.82;
+    }
+
+    .about-metrics {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 10px;
+      padding-top: 14px;
+      border-top: 1px solid rgba(212, 175, 55, 0.22);
+    }
+
+    .metric-box {
+      background: rgba(5, 13, 26, 0.72);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-sm);
+      padding: 12px 8px;
+      text-align: center;
+    }
+
+    .metric-value {
+      display: block;
+      font-family: "Cinzel", "Plus Jakarta Sans", sans-serif;
+      font-size: clamp(1.1rem, 2.8vw, 1.45rem);
+      font-weight: 800;
+      color: var(--gold-300);
+      line-height: 1.25;
+    }
+
+    .metric-label {
+      display: block;
+      font-size: 0.76rem;
+      color: var(--slate-300);
+      margin-top: 4px;
+      line-height: 1.35;
+    }
+
+    .about-traits-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
+    }
+
+    @media (min-width: 560px) {
+      .about-traits-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 14px;
+      }
+    }
+
+    .trait-card {
+      background: linear-gradient(160deg, rgba(17, 38, 71, 0.80), rgba(7, 18, 36, 0.94));
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-md);
+      padding: 16px 18px;
+      box-shadow: var(--shadow-card);
+      transition: border-color var(--transition), transform var(--transition);
+    }
+
+    .trait-card:hover {
+      border-color: var(--border-strong);
+      transform: translateY(-2px);
+    }
+
+    .trait-icon {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 34px;
+      height: 34px;
+      border-radius: 9px;
+      background: var(--gold-soft);
+      border: 1px solid var(--border-subtle);
+      font-size: 1rem;
+      margin-bottom: 10px;
+    }
+
+    .trait-title {
+      margin: 0 0 6px;
+      font-size: 0.96rem;
+      font-weight: 800;
+      color: var(--white);
+      line-height: 1.4;
+    }
+
+    .trait-desc {
+      margin: 0;
+      font-size: 0.88rem;
+      color: var(--slate-300);
+      line-height: 1.68;
+    }
+
+    /* 2x2 Grid of Unified Core Pillars */
+    .pillars-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+    }
+
+    @media (min-width: 768px) {
+      .pillars-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 20px;
+      }
+    }
+
+    .pillar-card {
+      display: flex;
+      flex-direction: column;
+      background: linear-gradient(160deg, rgba(17, 38, 71, 0.88), rgba(7, 18, 36, 0.96));
+      border: 1px solid var(--border-subtle);
+      border-top: 3px solid var(--gold-400);
+      border-radius: var(--radius-md);
+      padding: 20px 22px;
+      box-shadow: var(--shadow-card);
+      transition: border-color var(--transition), transform var(--transition);
+    }
+
+    .pillar-card:hover {
+      border-color: var(--border-strong);
+    }
+
+    .pillar-header {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 10px;
+    }
+
+    .pillar-numeral {
+      font-family: "Plus Jakarta Sans", "GeezAble", "Geez Able", "Noto Sans Ethiopic", sans-serif;
+      font-size: 0.88rem;
+      font-weight: 800;
+      color: var(--gold-400);
+      padding-top: 2px;
+      flex-shrink: 0;
+    }
+
+    .pillar-card-title {
+      margin: 0;
+      font-size: 1.08rem;
+      font-weight: 800;
+      color: var(--white);
+      line-height: 1.45;
+      flex: 1;
+    }
+
+    .pillar-card-desc {
+      margin: 0 0 14px;
+      font-size: 0.93rem;
+      color: var(--slate-200);
+      line-height: 1.75;
+    }
+
+    .pillar-toggle-btn {
+      appearance: none;
+      align-self: flex-start;
+      margin-top: auto;
+      background: transparent;
+      border: 1px solid var(--border-subtle);
+      border-radius: 8px;
+      color: var(--gold-300);
+      font-family: "Plus Jakarta Sans", "GeezAble", "Geez Able", "Noto Sans Ethiopic", sans-serif;
+      font-size: 0.84rem;
+      font-weight: 700;
+      padding: 7px 12px;
+      min-height: 36px;
+      cursor: pointer;
+      transition: background var(--transition), border-color var(--transition), color var(--transition);
+    }
+
+    .pillar-toggle-btn:hover {
+      background: var(--gold-soft);
+      border-color: var(--gold-400);
+      color: var(--gold-200);
+    }
+
+    .pillar-details {
+      margin: 12px 0 0;
+      padding: 12px 0 0 16px;
+      border-top: 1px solid rgba(212, 175, 55, 0.18);
+      color: var(--slate-300);
+      font-size: 0.89rem;
+      line-height: 1.7;
+    }
+
+    .pillar-details li {
+      margin-bottom: 6px;
+    }
+
+    .pillar-details li:last-child {
+      margin-bottom: 0;
+    }
+
+    /* Supporter Wall ("Light the Torch") */
+    .supporter-layout {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 22px;
+      align-items: start;
+    }
+
+    @media (min-width: 820px) {
+      .supporter-layout {
+        grid-template-columns: 1.15fr 0.85fr;
+        gap: 24px;
+      }
+    }
+
+    .counter-banner {
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 18px 20px;
+      border-radius: var(--radius-lg);
+      background: linear-gradient(135deg, rgba(212, 175, 55, 0.16), rgba(17, 38, 71, 0.92));
+      border: 1px solid var(--border-strong);
+      margin-bottom: 18px;
+      overflow: hidden;
+    }
+
+    .counter-banner.lit-pulse {
+      animation: goldFlash 900ms ease-out;
+    }
+
+    @keyframes goldFlash {
+      0% {
+        box-shadow: 0 0 0 0 rgba(243, 220, 140, 0.65);
+        border-color: var(--gold-200);
+      }
+      50% {
+        box-shadow: 0 0 34px 8px rgba(212, 175, 55, 0.42);
+        border-color: var(--gold-300);
+      }
+      100% {
+        box-shadow: 0 0 0 0 rgba(212, 175, 55, 0);
+        border-color: var(--border-strong);
+      }
+    }
+
+    .counter-left {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      min-width: 0;
+    }
+
+    .counter-meta {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .counter-label {
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--gold-300);
+      letter-spacing: 0.03em;
+    }
+
+    .counter-hint {
+      font-size: 0.86rem;
+      color: var(--slate-300);
+    }
+
+    .counter-number {
+      font-family: "Cinzel", "Plus Jakarta Sans", sans-serif;
+      font-size: clamp(1.85rem, 4vw, 2.5rem);
+      font-weight: 800;
+      color: var(--white);
+      line-height: 1;
+      text-align: right;
+      flex-shrink: 0;
+    }
+
+    .supporter-form-card,
+    .wall-card {
+      position: relative;
+      background: rgba(17, 38, 71, 0.82);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-lg);
+      padding: 20px;
+      box-shadow: var(--shadow-card);
+      overflow: hidden;
+    }
+
+    .form-group {
+      margin-bottom: 16px;
+    }
+
+    .form-label {
+      display: block;
+      font-size: 0.88rem;
+      font-weight: 700;
+      color: var(--gold-200);
+      margin-bottom: 6px;
+    }
+
+    .form-control {
+      width: 100%;
+      min-height: 46px;
+      padding: 10px 14px;
+      border-radius: var(--radius-sm);
+      border: 1px solid rgba(212, 175, 55, 0.35);
+      background: rgba(5, 13, 26, 0.85);
+      color: var(--white);
+      font-family: "Plus Jakarta Sans", "GeezAble", "Geez Able", "Noto Sans Ethiopic", sans-serif;
+      font-size: 0.96rem;
+      transition: border-color var(--transition), box-shadow var(--transition);
+    }
+
+    .form-control:focus {
+      outline: none;
+      border-color: var(--gold-400);
+      box-shadow: 0 0 0 3px rgba(212, 175, 55, 0.22);
+    }
+
+    .form-error {
+      margin: 8px 0 0;
+      font-size: 0.84rem;
+      color: #fca5a5;
+      min-height: 20px;
+    }
+
+    .wall-heading-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+
+    .wall-title {
+      margin: 0;
+      font-size: 1.08rem;
+      font-weight: 800;
+      color: var(--white);
+    }
+
+    .wall-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      max-height: 360px;
+      overflow-y: auto;
+    }
+
+    .wall-empty {
+      padding: 24px 14px;
+      text-align: center;
+      border: 1px dashed var(--border-subtle);
+      border-radius: var(--radius-md);
+      color: var(--slate-400);
+      font-size: 0.92rem;
+    }
+
+    .supporter-item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 12px 14px;
+      border-radius: var(--radius-md);
+      background: rgba(5, 13, 26, 0.72);
+      border: 1px solid var(--border-subtle);
+    }
+
+    .supporter-item.new-supporter {
+      border-color: var(--gold-300);
+      background: rgba(212, 175, 55, 0.14);
+      animation: highlightItem 1.4s ease-out;
+    }
+
+    @keyframes highlightItem {
+      0% {
+        transform: translateY(-4px);
+        box-shadow: 0 0 22px rgba(243, 220, 140, 0.45);
+      }
+      100% {
+        transform: translateY(0);
+        box-shadow: none;
+      }
+    }
+
+    .supporter-batch-label {
+      font-weight: 700;
+      color: var(--white);
+      font-size: 0.95rem;
+      word-break: break-word;
+    }
+
+    .supporter-year-badge {
+      flex-shrink: 0;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: var(--gold-soft);
+      border: 1px solid var(--border-strong);
+      color: var(--gold-300);
+      font-size: 0.78rem;
+      font-weight: 700;
+    }
+
+    /* Golden Spark Particle Animation */
+    .spark-layer {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      overflow: hidden;
+      z-index: 5;
+    }
+
+    .gold-spark {
+      position: absolute;
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: radial-gradient(circle, #fff7cc 0%, var(--gold-400) 65%, transparent 100%);
+      opacity: 0;
+      animation: sparkRise 950ms ease-out forwards;
+    }
+
+    @keyframes sparkRise {
+      0% {
+        opacity: 1;
+        transform: translate(0, 0) scale(0.7);
+      }
+      100% {
+        opacity: 0;
+        transform: translate(var(--dx, 14px), var(--dy, -46px)) scale(1.25);
+      }
+    }
+
+    /* Share / Copy Summary Idea Box */
+    .share-card {
+      background: linear-gradient(145deg, rgba(17, 38, 71, 0.88), rgba(10, 25, 47, 0.96));
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-lg);
+      padding: 22px;
+      box-shadow: var(--shadow-card);
+    }
+
+    .summary-preview {
+      width: 100%;
+      min-height: 128px;
+      padding: 14px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border-subtle);
+      background: rgba(5, 13, 26, 0.78);
+      color: var(--slate-200);
+      font-family: "Plus Jakarta Sans", "GeezAble", "Geez Able", "Noto Sans Ethiopic", sans-serif;
+      font-size: 0.92rem;
+      line-height: 1.72;
+      resize: vertical;
+      margin-bottom: 14px;
+    }
+
+    .share-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .feedback-msg {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.9rem;
+      font-weight: 700;
+      color: var(--emerald-400);
+      min-height: 24px;
+    }
+
+    /* Footer */
+    .site-footer {
+      padding: 28px 0 44px;
+      text-align: center;
+      color: var(--slate-300);
+      font-size: 0.9rem;
+      line-height: 1.75;
+      border-top: 1px solid var(--border-subtle);
+      overflow-wrap: anywhere;
+    }
+
+    .site-footer p {
+      margin: 6px 0;
+      padding: 0 4px;
+    }
+  </style>
+</head>
+<body class="lang-am">
+  <!-- Sticky Top Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand-link">
+        <!-- Single-Ring Antique Gold Torch Emblem (Header) -->
+        <span class="torch-emblem torch-emblem--sm" aria-hidden="true">
+          <svg viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="torchFlameOuterSm" x1="40" y1="6" x2="40" y2="36" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#FFF7C4" />
+                <stop offset="48%" stop-color="#E5C158" />
+                <stop offset="100%" stop-color="#B88714" />
+              </linearGradient>
+              <linearGradient id="torchFlameInnerSm" x1="40" y1="12" x2="40" y2="33" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#FFFFFF" />
+                <stop offset="65%" stop-color="#F7E08C" />
+                <stop offset="100%" stop-color="#D4AF37" />
+              </linearGradient>
+              <linearGradient id="torchHolderMetalSm" x1="22" y1="36" x2="58" y2="76" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#F9E8A6" />
+                <stop offset="52%" stop-color="#D4AF37" />
+                <stop offset="100%" stop-color="#8A6510" />
+              </linearGradient>
+              <linearGradient id="torchHolderHighlightSm" x1="32" y1="36" x2="42" y2="75" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#FFF8D2" stop-opacity="0.92" />
+                <stop offset="100%" stop-color="#F3DC8C" stop-opacity="0.55" />
+              </linearGradient>
+            </defs>
+            <!-- Single Antique Gold Circular Ring -->
+            <circle cx="40" cy="40" r="37" stroke="#D4AF37" stroke-width="1.6" stroke-opacity="0.65" />
+            <!-- Sculpted Flame -->
+            <path d="M40 7C34.5 13.5 32.2 18.6 33.4 24.1C30.4 21.8 29.4 18.2 30.1 14.8C26.4 19.4 25.8 26.6 29.5 32.1C31.8 35.5 35.8 37.4 40 37.4C46.2 37.4 51.4 32.5 51.4 26.2C51.4 19.2 45.8 12.8 40 7Z" fill="url(#torchFlameOuterSm)" />
+            <path d="M41.2 14.5C37.6 19.3 36.8 24.2 38.6 28.8C36.6 27.4 35.8 25.2 36.2 22.8C34.2 25.7 34.4 30.1 37.2 32.6C39.2 34.4 42.6 34.6 44.8 32.7C47.2 30.6 47.4 26.4 45.4 22.4C44.2 19.9 42.6 17.1 41.2 14.5Z" fill="url(#torchFlameInnerSm)" />
+            <!-- Flared, Segmented & Banded Torch Holder -->
+            <path d="M23.5 37.2C23.5 35.8 30.9 35.2 40 35.2C49.1 35.2 56.5 35.8 56.5 37.2C56.5 38.3 54.4 39.2 51.6 39.8L52.6 41.8C50.4 42.5 49.4 43.2 49.4 44.2C47.4 46.8 45.8 49.6 45.4 52.6C46.8 53.0 47.7 53.7 47.7 54.5C47.7 55.3 46.8 55.9 45.3 56.3L44.1 64.4C45.7 64.8 46.7 65.4 46.7 66.2C46.7 67.0 45.6 67.6 43.9 68.0C44.5 69.7 43.9 71.8 40 75.8C36.1 71.8 35.5 69.7 36.1 68.0C34.4 67.6 33.3 67.0 33.3 66.2C33.3 65.4 34.3 64.8 35.9 64.4L34.7 56.3C33.2 55.9 32.3 55.3 32.3 54.5C32.3 53.7 33.2 53.0 34.6 52.6C34.2 49.6 32.6 46.8 30.6 44.2C30.6 43.2 29.6 42.5 27.4 41.8L28.4 39.8C25.6 39.2 23.5 38.3 23.5 37.2Z" fill="url(#torchHolderMetalSm)" />
+            <!-- Horizontal Recessed Bands & Highlight Planes -->
+            <path d="M26.2 38.4C31.5 39.0 48.5 39.0 53.8 38.4" stroke="#081526" stroke-width="1.35" stroke-linecap="round" />
+            <path d="M28.6 41.4C33.0 42.0 47.0 42.0 51.4 41.4" stroke="#081526" stroke-width="1.25" stroke-linecap="round" />
+            <path d="M33.2 44.2H39.8L38.9 51.6H35.2C34.6 48.8 33.9 46.3 33.2 44.2Z" fill="url(#torchHolderHighlightSm)" />
+            <path d="M35.2 53.8C37.6 54.2 42.4 54.2 44.8 53.8" stroke="#081526" stroke-width="1.2" stroke-linecap="round" />
+            <path d="M36.0 56.4H39.8L39.2 63.6H36.8L36.0 56.4Z" fill="url(#torchHolderHighlightSm)" />
+            <path d="M36.5 65.8C38.4 66.2 41.6 66.2 43.5 65.8" stroke="#081526" stroke-width="1.15" stroke-linecap="round" />
+            <path d="M37.4 68.4H39.8V74.2C38.2 72.1 37.5 70.1 37.4 68.4Z" fill="url(#torchHolderHighlightSm)" />
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-title" id="headerOrgTitle">MULSSA • 2019 ዓ.ም.</span>
+          <span class="brand-sub" id="headerOrgSub">መቐለ ዩኒቨርሲቲ • የህግ ትምህርት ኮሌጅ</span>
+        </span>
+      </a>
+
+      <div class="lang-toggle" role="group" aria-label="Language switcher">
+        <button type="button" class="lang-btn" id="btnLangAm" aria-pressed="true">አማርኛ</button>
+        <button type="button" class="lang-btn" id="btnLangEn" aria-pressed="false">English</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Centered Auto-Dismissing Language Switch Status Toast -->
+  <div class="lang-toast" id="langToast" role="status" aria-live="polite">
+    <span class="lang-toast-dot" aria-hidden="true"></span>
+    <span id="langToastText">ቋንቋ፡ አማርኛ</span>
+    <button type="button" class="lang-toast-dismiss" id="dismissLangToast" aria-label="Dismiss language notice">&times;</button>
+  </div>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero-panel">
+          <div class="hero-grid" style="grid-template-columns: 1fr;">
+            <div class="hero-content" style="text-align: center;">
+              <div class="role-badge translatable" id="roleBadge">ለMULSSA ፕሬዚዳንትነት እጩ ተወዳዳሪ • 2019 ዓ.ም.</div>
+
+              <h1 class="hero-name-en translatable" id="heroCandidateName">ቢንያም ተስፋይ ገብረስላሴ</h1>
+
+              <div class="hero-emblem-slot" style="margin: 22px 0 8px; flex-direction: column; gap: 10px;">
+                <!-- Single-Ring Antique Gold Torch Emblem (Hero Showcase) -->
+                <div class="torch-emblem torch-emblem--hero" aria-hidden="true">
+                  <svg viewBox="0 0 96 96" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <defs>
+                      <linearGradient id="torchFlameOuterHero" x1="48" y1="8" x2="48" y2="44" gradientUnits="userSpaceOnUse">
+                        <stop offset="0%" stop-color="#FFF9CC" />
+                        <stop offset="45%" stop-color="#E5C158" />
+                        <stop offset="100%" stop-color="#B38212" />
+                      </linearGradient>
+                      <linearGradient id="torchFlameTongueHero" x1="36" y1="16" x2="62" y2="42" gradientUnits="userSpaceOnUse">
+                        <stop offset="0%" stop-color="#F7E292" />
+                        <stop offset="100%" stop-color="#C89B20" />
+                      </linearGradient>
+                      <linearGradient id="torchFlameCoreHero" x1="48" y1="15" x2="48" y2="39" gradientUnits="userSpaceOnUse">
+                        <stop offset="0%" stop-color="#FFFFFF" />
+                        <stop offset="60%" stop-color="#FCE594" />
+                        <stop offset="100%" stop-color="#D4AF37" />
+                      </linearGradient>
+                      <linearGradient id="torchHolderMetalHero" x1="27" y1="43" x2="69" y2="91" gradientUnits="userSpaceOnUse">
+                        <stop offset="0%" stop-color="#F9E8A6" />
+                        <stop offset="50%" stop-color="#D4AF37" />
+                        <stop offset="100%" stop-color="#855F0E" />
+                      </linearGradient>
+                      <linearGradient id="torchHolderHighlightHero" x1="38" y1="44" x2="50" y2="90" gradientUnits="userSpaceOnUse">
+                        <stop offset="0%" stop-color="#FFF9D6" stop-opacity="0.94" />
+                        <stop offset="100%" stop-color="#F3DC8C" stop-opacity="0.58" />
+                      </linearGradient>
+                    </defs>
+                    <!-- Single Antique Gold Circular Ring -->
+                    <circle cx="48" cy="48" r="44.5" stroke="#D4AF37" stroke-width="1.8" stroke-opacity="0.68" />
+                    <!-- Sculpted Flowing Flame with Side & Center Tongues -->
+                    <path d="M48 7.5C41.4 15.4 38.6 21.6 40.1 28.2C36.5 25.4 35.3 21.1 36.2 17.0C31.7 22.5 31.0 31.2 35.4 37.8C38.2 41.9 42.9 44.2 48 44.2C55.5 44.2 61.8 38.3 61.8 30.6C61.8 22.1 55.0 14.4 48 7.5Z" fill="url(#torchFlameOuterHero)" />
+                    <path d="M54.2 17.5C51.2 22.2 50.6 27.0 52.4 31.8C54.6 30.1 55.9 27.4 55.6 24.5C57.6 27.8 57.5 32.8 54.5 35.8C51.8 38.5 47.4 38.6 44.6 36.2C47.8 36.8 50.8 35.1 51.6 32.0C49.6 32.6 47.5 31.8 46.6 29.9C45.3 27.2 46.4 23.4 49.4 20.4C51.1 18.7 52.8 17.9 54.2 17.5Z" fill="url(#torchFlameTongueHero)" />
+                    <path d="M48.6 15.5C44.4 21.2 43.4 27.0 45.6 32.4C43.2 30.8 42.2 28.1 42.7 25.3C40.3 28.8 40.6 34.0 43.9 37.0C46.3 39.2 50.4 39.4 53.0 37.1C55.9 34.6 56.1 29.6 53.7 24.8C52.2 21.9 50.3 18.7 48.6 15.5Z" fill="url(#torchFlameCoreHero)" />
+                    <!-- Flared, Segmented & Banded Torch Holder -->
+                    <path d="M27.6 44.6C27.6 43.0 36.7 42.2 48 42.2C59.3 42.2 68.4 43.0 68.4 44.6C68.4 46.0 65.8 47.1 62.3 47.9L63.6 50.4C60.8 51.3 59.6 52.2 59.6 53.5C57.0 56.8 55.1 60.4 54.6 64.2C56.4 64.7 57.5 65.6 57.5 66.6C57.5 67.6 56.3 68.4 54.4 68.9L52.9 79.2C54.9 79.7 56.2 80.5 56.2 81.5C56.2 82.5 54.8 83.3 52.7 83.8C53.5 86.0 52.7 88.6 48 93.6C43.3 88.6 42.5 86.0 43.3 83.8C41.2 83.3 39.8 82.5 39.8 81.5C39.8 80.5 41.1 79.7 43.1 79.2L41.6 68.9C39.7 68.4 38.5 67.6 38.5 66.6C38.5 65.6 39.6 64.7 41.4 64.2C40.9 60.4 39.0 56.8 36.4 53.5C36.4 52.2 35.2 51.3 32.4 50.4L33.7 47.9C30.2 47.1 27.6 46.0 27.6 44.6Z" fill="url(#torchHolderMetalHero)" />
+                    <!-- Recessed Bands & Sculpted Highlight Facets -->
+                    <path d="M31.0 46.2C37.6 47.0 58.4 47.0 65.0 46.2" stroke="#071324" stroke-width="1.65" stroke-linecap="round" />
+                    <path d="M34.0 50.0C39.6 50.8 56.4 50.8 62.0 50.0" stroke="#071324" stroke-width="1.5" stroke-linecap="round" />
+                    <path d="M39.8 53.6H47.8L46.7 63.0H42.1C41.4 59.5 40.6 56.4 39.8 53.6Z" fill="url(#torchHolderHighlightHero)" />
+                    <path d="M42.2 65.8C45.2 66.3 50.8 66.3 53.8 65.8" stroke="#071324" stroke-width="1.45" stroke-linecap="round" />
+                    <path d="M43.2 69.0H47.8L47.0 78.2H44.1L43.2 69.0Z" fill="url(#torchHolderHighlightHero)" />
+                    <path d="M43.8 81.0C46.2 81.5 49.8 81.5 52.2 81.0" stroke="#071324" stroke-width="1.35" stroke-linecap="round" />
+                    <path d="M44.8 84.2H47.8V91.6C45.8 89.0 44.9 86.5 44.8 84.2Z" fill="url(#torchHolderHighlightHero)" />
+                  </svg>
+                </div>
+                <div class="translatable" id="heroTorchCaption" style="display: inline-flex; align-items: center; gap: 7px; padding: 4px 12px; border-radius: 999px; background: rgba(212, 175, 55, 0.09); border: 1px solid rgba(212, 175, 55, 0.28); color: var(--gold-300); font-size: 0.78rem; font-weight: 700; letter-spacing: 0.04em;">
+                  <span>✦</span>
+                  <span id="heroTorchTitle">Lux Veritatis</span>
+                </div>
+              </div>
+
+              <div class="hero-actions" style="margin-top: 22px; justify-content: center;">
+                <a href="#about" class="btn btn-gold translatable" id="ctaAbout">ስለ እኔ ይወቁ</a>
+                <a href="#blueprint" class="btn btn-outline translatable" id="ctaBlueprint">ዋና አቅጣጫዎች ይመልከቱ</a>
+                <a href="#supporter-wall" class="btn btn-outline translatable" id="ctaLightTorch">ችቦውን ያብሩ</a>
+                <a href="#share-summary" class="btn btn-outline translatable" id="ctaShareJump">ማጠቃለያ ያጋሩ</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Candidate Section: Who Is Biniam Tesfay? -->
+    <section class="section" id="about" aria-labelledby="aboutSectionTitle">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker translatable" id="aboutKicker">እጩዎን በቅርበት ይወቁ</span>
+          <h2 class="section-title translatable" id="aboutSectionTitle">ቢንያም ተስፋይ ማን ነው?</h2>
+
+        </div>
+
+        <div class="about-traits-grid translatable" id="aboutTraitsGrid" aria-live="polite" style="grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));"></div>
+      </div>
+    </section>
+
+    <!-- 2x2 Expandable Grid of Four Unified Core Campaign Pillars -->
+    <section class="section" id="blueprint" aria-labelledby="blueprintSectionTitle">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker translatable" id="blueprintKicker">የቢንያም ፕሮፖዛል ዋና ዋና የትኩረት አቅጣጫዎች</span>
+          <h2 class="section-title translatable" id="blueprintSectionTitle">ዋና የትኩረት አቅጣጫዎች</h2>
+
+        </div>
+
+        <div class="pillars-grid translatable" id="pillarsGrid" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- Anonymous Batch-Only "Light the Torch" Supporter Wall -->
+    <section class="section" id="supporter-wall" aria-labelledby="supporterSectionTitle">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker translatable" id="supporterKicker">ድጋፋቹን ኣሳዩኝ</span>
+          <h2 class="section-title translatable" id="supporterSectionTitle">ችቦውን ያብሩ</h2>
+          <p class="section-lead translatable" id="supporterLead">
+            ስንተኛ ዓመት ተማሪ ኖት? እሱዋን በመምረጥ ችቦውን ያብሩ። ግልፅነት ለሞላበት MULSSA ይሰለፉ።
+          </p>
+        </div>
+
+        <div class="counter-banner" id="counterBanner">
+          <div class="counter-left">
+            <!-- Single-Ring Antique Gold Torch Emblem (Supporter Counter) -->
+            <span class="torch-emblem torch-emblem--counter" aria-hidden="true">
+              <svg viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                  <linearGradient id="torchFlameOuterCnt" x1="40" y1="6" x2="40" y2="36" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stop-color="#FFF7C4" />
+                    <stop offset="48%" stop-color="#E5C158" />
+                    <stop offset="100%" stop-color="#B88714" />
+                  </linearGradient>
+                  <linearGradient id="torchFlameInnerCnt" x1="40" y1="12" x2="40" y2="33" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stop-color="#FFFFFF" />
+                    <stop offset="65%" stop-color="#F7E08C" />
+                    <stop offset="100%" stop-color="#D4AF37" />
+                  </linearGradient>
+                  <linearGradient id="torchHolderMetalCnt" x1="22" y1="36" x2="58" y2="76" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stop-color="#F9E8A6" />
+                    <stop offset="52%" stop-color="#D4AF37" />
+                    <stop offset="100%" stop-color="#8A6510" />
+                  </linearGradient>
+                  <linearGradient id="torchHolderHighlightCnt" x1="32" y1="36" x2="42" y2="75" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stop-color="#FFF8D2" stop-opacity="0.92" />
+                    <stop offset="100%" stop-color="#F3DC8C" stop-opacity="0.55" />
+                  </linearGradient>
+                </defs>
+                <!-- Single Antique Gold Circular Ring -->
+                <circle cx="40" cy="40" r="37" stroke="#D4AF37" stroke-width="1.6" stroke-opacity="0.65" />
+                <!-- Sculpted Flame -->
+                <path d="M40 7C34.5 13.5 32.2 18.6 33.4 24.1C30.4 21.8 29.4 18.2 30.1 14.8C26.4 19.4 25.8 26.6 29.5 32.1C31.8 35.5 35.8 37.4 40 37.4C46.2 37.4 51.4 32.5 51.4 26.2C51.4 19.2 45.8 12.8 40 7Z" fill="url(#torchFlameOuterCnt)" />
+                <path d="M41.2 14.5C37.6 19.3 36.8 24.2 38.6 28.8C36.6 27.4 35.8 25.2 36.2 22.8C34.2 25.7 34.4 30.1 37.2 32.6C39.2 34.4 42.6 34.6 44.8 32.7C47.2 30.6 47.4 26.4 45.4 22.4C44.2 19.9 42.6 17.1 41.2 14.5Z" fill="url(#torchFlameInnerCnt)" />
+                <!-- Flared, Segmented & Banded Torch Holder -->
+                <path d="M23.5 37.2C23.5 35.8 30.9 35.2 40 35.2C49.1 35.2 56.5 35.8 56.5 37.2C56.5 38.3 54.4 39.2 51.6 39.8L52.6 41.8C50.4 42.5 49.4 43.2 49.4 44.2C47.4 46.8 45.8 49.6 45.4 52.6C46.8 53.0 47.7 53.7 47.7 54.5C47.7 55.3 46.8 55.9 45.3 56.3L44.1 64.4C45.7 64.8 46.7 65.4 46.7 66.2C46.7 67.0 45.6 67.6 43.9 68.0C44.5 69.7 43.9 71.8 40 75.8C36.1 71.8 35.5 69.7 36.1 68.0C34.4 67.6 33.3 67.0 33.3 66.2C33.3 65.4 34.3 64.8 35.9 64.4L34.7 56.3C33.2 55.9 32.3 55.3 32.3 54.5C32.3 53.7 33.2 53.0 34.6 52.6C34.2 49.6 32.6 46.8 30.6 44.2C30.6 43.2 29.6 42.5 27.4 41.8L28.4 39.8C25.6 39.2 23.5 38.3 23.5 37.2Z" fill="url(#torchHolderMetalCnt)" />
+                <!-- Horizontal Recessed Bands & Highlight Planes -->
+                <path d="M26.2 38.4C31.5 39.0 48.5 39.0 53.8 38.4" stroke="#081526" stroke-width="1.35" stroke-linecap="round" />
+                <path d="M28.6 41.4C33.0 42.0 47.0 42.0 51.4 41.4" stroke="#081526" stroke-width="1.25" stroke-linecap="round" />
+                <path d="M33.2 44.2H39.8L38.9 51.6H35.2C34.6 48.8 33.9 46.3 33.2 44.2Z" fill="url(#torchHolderHighlightCnt)" />
+                <path d="M35.2 53.8C37.6 54.2 42.4 54.2 44.8 53.8" stroke="#081526" stroke-width="1.2" stroke-linecap="round" />
+                <path d="M36.0 56.4H39.8L39.2 63.6H36.8L36.0 56.4Z" fill="url(#torchHolderHighlightCnt)" />
+                <path d="M36.5 65.8C38.4 66.2 41.6 66.2 43.5 65.8" stroke="#081526" stroke-width="1.15" stroke-linecap="round" />
+                <path d="M37.4 68.4H39.8V74.2C38.2 72.1 37.5 70.1 37.4 68.4Z" fill="url(#torchHolderHighlightCnt)" />
+              </svg>
+            </span>
+            <div class="counter-meta">
+              <span class="counter-label" id="counterLabel">ችቦውን በማብራት ድጋፍዎን ያሳዩኝ</span>
+            </div>
+          </div>
+          <div class="counter-number" id="supporterCount" aria-live="polite" style="font-size: 0.85rem; font-family: inherit; padding: 7px 12px; border-radius: 999px; background: rgba(5, 13, 26, 0.72); border: 1px solid rgba(212, 175, 55, 0.35); color: var(--gold-300); letter-spacing: 0.02em;">🔒</div>
+        </div>
+
+        <div class="supporter-layout">
+          <div class="supporter-form-card" id="supporterFormCard">
+            <div class="spark-layer" id="sparkLayer" aria-hidden="true"></div>
+            <form id="supporterForm" novalidate>
+              <div class="form-group">
+                <label class="form-label" for="supporterYear" id="labelSupporterYear">የትምህርት ዓመት</label>
+                <select id="supporterYear" name="supporterYear" class="form-control" required>
+                  <option value="2nd Year" id="optYear2">2ኛ ዓመት</option>
+                  <option value="3rd Year" id="optYear3">3ኛ ዓመት</option>
+                  <option value="4th Year" id="optYear4">4ኛ ዓመት</option>
+                  <option value="5th Year" id="optYear5">5ኛ ዓመት</option>
+                </select>
+              </div>
+
+              <button type="submit" class="btn btn-gold" id="submitSupporterBtn" style="width: 100%;">
+                ችቦውን ያብሩ
+              </button>
+              <p class="form-error" id="formError" role="alert"></p>
+            </form>
+          </div>
+
+          <div class="wall-card">
+            <div class="wall-heading-row">
+              <h3 class="wall-title" id="wallTitle">የበሩ ችቦዎች መዝገብ</h3>
+            </div>
+            <div id="batchBreakdownBar" style="display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 14px;" aria-live="polite"></div>
+            <ul class="wall-list" id="supporterList" aria-live="polite"></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Share / Copy Summary Idea -->
+    <section class="section" id="share-summary" aria-labelledby="shareSectionTitle">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker translatable" id="shareKicker">ለጓደኞችዎ ያጋሩ</span>
+          <h2 class="section-title translatable" id="shareSectionTitle">ማጠቃለያ ሀሳብ</h2>
+          <p class="section-lead translatable" id="shareLead">
+            ይህ አጭር የምርጫ ዘመቻ መልእክቴን ይቅዱና ለመቐለ ዩኒቨርሲቲ የህግ ተማሪዎች ጓደኞችዎን ያጋሩ 😁
+          </p>
+        </div>
+
+        <div class="share-card">
+          <label class="form-label" for="summaryText" id="summaryLabel">ማጠቃለያ ሀሳብ</label>
+          <textarea id="summaryText" class="summary-preview" readonly aria-label="Campaign summary text"></textarea>
+          <div class="share-actions">
+            <button type="button" class="btn btn-gold" id="copySummaryBtn">ማጠቃለያ ይቅዱ</button>
+            <button type="button" class="btn btn-outline" id="nativeShareBtn">ያጋሩ</button>
+            <span class="feedback-msg" id="shareFeedback" role="status" aria-live="polite"></span>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Closing Slogan Banner -->
+    <section class="section" style="padding: 34px 0; text-align: center; border-bottom: 0;">
+      <div class="container">
+        <div style="background: linear-gradient(145deg, rgba(17, 38, 71, 0.88), rgba(10, 25, 47, 0.96)); border: 1px solid var(--border-strong); border-radius: var(--radius-lg); padding: 26px 22px; box-shadow: var(--shadow-card);">
+          <p class="hero-slogan translatable" id="heroSlogan" style="margin: 0 auto; font-size: clamp(1rem, 2.2vw, 1.18rem); color: var(--gold-200); max-width: 760px;">
+            አሠራሩ ለተማሪዎች ግልጽ የሆነ እና ተቋማዊ ቅርፅ ያለው MULSSA አብረን እንገንባ! ለአካዳሚክ ጥራት፣ ለተግባራዊ የህግ ሙያ እና በመረጃ ለተደገፈ የተማሪዎች መብት ጥበቃ።
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p id="footerOrg">MULSSA (የመቐለ ዩኒቨርሲቲ የህግ ተማሪዎች ማህበር) • የህግ ትምህርት ኮሌጅ</p>
+      <p id="footerCandidate">ቢንያም ተስፋይ ገብረስላሴ (Biniam Tesfay Gebreslase) • 2019 ዓ.ም.</p>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const STORAGE_KEY = "mulssa_2019_torch_supporters_v2";
+      const TORCH_LOCK_KEY = "mulssa_2019_torch_lit_lock_v1";
+
+      // Localized UI copy in Amharic and English with no em-dashes in visible copy or summaries
+      const UI_COPY = {
+        en: {
+          htmlLang: "en",
+          switchNotice: "Language: English",
+          headerOrgTitle: "MULSSA • 2019 E.C.",
+          headerOrgSub: "Mekelle University • School of Law",
+          roleBadge: "Candidate for MULSSA President • 2019 E.C.",
+          heroCandidateName: "Biniam Tesfay Gebreslase",
+          heroSlogan: "Let's build a MULSSA with transparent operations and an institutional structure! For academic quality, practical legal profession, and evidence-based protection of student rights.",
+          ctaAbout: "Meet Biniam",
+          ctaBlueprint: "Explore Core Pillars",
+          aboutKicker: "A Bit About Me",
+          aboutSectionTitle: "Who Is Biniam Tesfay?",
+          ctaLightTorch: "Light the Torch",
+          ctaShareJump: "Share Summary",
+          blueprintKicker: "Work Plan",
+          blueprintSectionTitle: "Key Focus Areas",
+          expandLabel: "View Key Actions",
+          collapseLabel: "Hide Actions",
+          supporterKicker: "Show Your Support",
+          supporterSectionTitle: "Light the Torch",
+          heroTorchTitle: "Lux Veritatis",
+          supporterLead: "Which year student are you? Select it to light the torch. Stand for a transparent MULSSA.",
+          counterLabel: "Light the Torch to Show Your Support",
+          labelSupporterYear: "Academic Year",
+          yearOptions: {
+            "2nd Year": "2nd Year",
+            "3rd Year": "3rd Year",
+            "4th Year": "4th Year",
+            "5th Year": "5th Year"
+          },
+          torchLitLabel: "Torch Lit",
+          submitSupporterBtn: "Light the Torch",
+          wallTitle: "Lit Torches Log",
+          wallEmpty: "No torches lit yet. Select your academic year and be the first to light the torch.",
+          torchAlreadyLitBtn: "Torch already lit from this device ✓",
+          errAlreadyLit: "You have already lit a torch from this device.",
+          errInvalidYear: "Please select a valid academic year.",
+          shareKicker: "Share with Your Friends",
+          shareSectionTitle: "Summary Idea",
+          shareLead: "Copy this short election campaign message and share it with your Mekelle University law student friends 😁",
+          summaryLabel: "Summary Idea",
+          copySummaryBtn: "Copy Summary",
+          nativeShareBtn: "Share",
+          copiedFeedback: "Campaign summary copied to clipboard.",
+          sharedFeedback: "Campaign summary shared.",
+          copyFallbackFeedback: "Summary ready to copy from the box above.",
+          footerOrg: "MULSSA (Mekelle University Law Students' Association) • School of Law",
+          footerCandidate: "Biniam Tesfay Gebreslase (ቢንያም ተስፋይ ገብረስላሴ) • 2019 E.C.",
+          summaryText: "Vote for Biniam, candidate for MULSSA President. Key focus areas: academic quality, exit exam preparation, opening the digital law library & peer tutorials; Moot Court, Mock Trial, Debate, programs actively engaging women students & public lectures; evidence-based protection of student rights, grievance committee & disability accessibility and computer renewal request; MULSSA Cup, 3rd-year Half-Life program & MULSSA Alumni connection... ✌️"
+        },
+        am: {
+          htmlLang: "am",
+          switchNotice: "ቋንቋ፡ አማርኛ",
+          headerOrgTitle: "MULSSA • 2019 ዓ.ም.",
+          headerOrgSub: "መቐለ ዩኒቨርሲቲ • የህግ ትምህርት ኮሌጅ",
+          roleBadge: "ለMULSSA ፕሬዚዳንትነት እጩ ተወዳዳሪ • 2019 ዓ.ም.",
+          heroCandidateName: "ቢንያም ተስፋይ ገብረስላሴ",
+          heroSlogan: "አሠራሩ ለተማሪዎች ግልጽ የሆነ እና ተቋማዊ ቅርፅ ያለው MULSSA አብረን እንገንባ! ለአካዳሚክ ጥራት፣ ለተግባራዊ የህግ ሙያ እና በመረጃ ለተደገፈ የተማሪዎች መብት ጥበቃ።",
+          ctaAbout: "ስለ እኔ ይወቁ",
+          ctaBlueprint: "ዋና አቅጣጫዎች ይመልከቱ",
+          aboutKicker: "ስለ እኔ በአጭሩ",
+          aboutSectionTitle: "ቢንያም ተስፋይ ማን ነው?",
+          ctaLightTorch: "ችቦውን ያብሩ",
+          ctaShareJump: "ማጠቃለያ ያጋሩ",
+          blueprintKicker: "የሥራ ዕቅድ",
+          blueprintSectionTitle: "ዋና የትኩረት አቅጣጫዎች",
+          expandLabel: "ዝርዝር ነጥቦችን ይመልከቱ",
+          collapseLabel: "ዝርዝር ይደብቁ",
+          supporterKicker: "ድጋፋቹን ኣሳዩኝ",
+          supporterSectionTitle: "ችቦውን ያብሩ",
+          heroTorchTitle: "Lux Veritatis",
+          supporterLead: "ስንተኛ ዓመት ተማሪ ኖት? እሱዋን በመምረጥ ችቦውን ያብሩ። ግልፅነት ለሞላበት MULSSA ይሰለፉ።",
+          counterLabel: "ችቦውን በማብራት ድጋፍዎን ያሳዩኝ",
+          labelSupporterYear: "የትምህርት ዓመት",
+          yearOptions: {
+            "2nd Year": "2ኛ ዓመት",
+            "3rd Year": "3ኛ ዓመት",
+            "4th Year": "4ኛ ዓመት",
+            "5th Year": "5ኛ ዓመት"
+          },
+          torchLitLabel: "የበራ ችቦ",
+          submitSupporterBtn: "ችቦውን ያብሩ",
+          wallTitle: "የበሩ ችቦዎች መዝገብ",
+          wallEmpty: "እስካሁን የበራ ችቦ የለም። የትምህርት ዓመትዎን በመምረጥ የመጀመሪያውን ችቦ ያብሩ።",
+          torchAlreadyLitBtn: "ችቦው ከዚህ መሣሪያ በርቷል ✓",
+          errAlreadyLit: "ከዚህ መሣሪያ ቀድሞውኑ ችቦ አብርተዋል።",
+          errInvalidYear: "እባክዎ ትክክለኛ የትምህርት ዓመት ይምረጡ።",
+          shareKicker: "ለጓደኞችዎ ያጋሩ",
+          shareSectionTitle: "ማጠቃለያ ሀሳብ",
+          shareLead: "ይህ አጭር የምርጫ ዘመቻ መልእክቴን ይቅዱና ለመቐለ ዩኒቨርሲቲ የህግ ተማሪዎች ጓደኞችዎን ያጋሩ 😁",
+          summaryLabel: "ማጠቃለያ ሀሳብ",
+          copySummaryBtn: "ማጠቃለያ ይቅዱ",
+          nativeShareBtn: "ያጋሩ",
+          copiedFeedback: "ማጠቃለያ ሀሳብ ተቀድቷል።",
+          sharedFeedback: "ማጠቃለያ ሀሳብ ተጋርቷል።",
+          copyFallbackFeedback: "ከላይ ባለው ሳጥን ውስጥ ማጠቃለያውን መቅዳት ይችላሉ።",
+          footerOrg: "MULSSA (የመቐለ ዩኒቨርሲቲ የህግ ተማሪዎች ማህበር) • የህግ ትምህርት ኮሌጅ",
+          footerCandidate: "ቢንያም ተስፋይ ገብረስላሴ (Biniam Tesfay Gebreslase) • 2019 ዓ.ም.",
+          summaryText: "ለMULSSA ፕሬዚዳንትነት እጩ ተወዳዳሪ የሆነውን ቢንያምን ይምረጡ። ዋና ዋና የሚሰራቸው ሰራዎች፡- የአካዳሚክ ጥራት፣ Exit Exam ዝግጅት፣ የዲጂታል law library ማስከፈት እና tutorial መስጠት፤ Moot Court፣ Mock Trial፣ Debate፣ ሴት ተማሪዎችን በሚገባ ያሳተፉ ስራዎች፣ Public Lectures፤ በመረጃ የተደገፈ የተማሪዎች መብት ጥበቃ፣ ቅሬታ ኮሚቴ እና ለአካል ጉዳተኛ ተማሪዎች ተደራሽነትና የኮምፒውተር እድሳት ጥያቄ፣ MULSSA Cup፣ የ3ኛ ዓመት Half-Life ዝግጅት እና የMULSSA Alumni ግንኙነት... ✌️"
+        }
+      };
+
+      // Four unified core campaign pillars rendered in a 2x2 expandable grid
+      const CAMPAIGN_PILLARS = [
+        {
+          id: "academic",
+          numeral: "01",
+          en: {
+            title: "Academic Quality, Exit Exam & Law Library",
+            desc: "Strengthening academic preparation, library accessibility, and shared peer learning across the school.",
+            bullets: [
+              "24-hour and calendar-day law library access with improved seating, outlets, and quiet study space",
+              "Reopening the closed digital library and exit exam candidates' library alongside targeted course revisions",
+              "Peer tutorials led by upper-year students and gradual replacement of worn books and weak internet"
+            ]
+          },
+          am: {
+            title: "የአካዳሚክ ጥራት፣ Exit Exam እና የህግ ቤተ-መጻሕፍት",
+            desc: "የንባብ ግብዓቶችን፣ የፈተና ዝግጅትን እና እርስ በርስ የመረዳዳት ባህልን በተቋማዊ ድጋፍ ማጠናከር።",
+            bullets: [
+              "የህግ ቤተ-መጻሕፍት ለ24 ሰዓት እና በካሌንደር ቀናት ክፍት እንዲሆን መሥራት። የሶኬት፣ የቦታና የጫጫታ ችግሮችን እንዲፈቱ መስራት",
+              "ተዘግቶ የሚገኘውን ዲጂታል ላይብረሪ እና የexit exam ተፈታኝ ተማሪዎች ላይብረሪ ማስጀመርና ብቃት ባላቸው መምህራን Tutorial እንዲሰጥ መጠየቅ",
+              "በ3ኛ፣ 4ኛ እና 5ኛ ዓመት ተማሪዎች የሚመራ tutorial እንዲሁም ያረጁ መጻሕፍትን እንዲተኩና የኢንተርኔት አገልግሎት እንዲሻሻል ምስራት"
+            ]
+          }
+        },
+        {
+          id: "practice",
+          numeral: "02",
+          en: {
+            title: "Practical Legal Skills, Clubs & Women's Participation",
+            desc: "Turning classroom doctrine into real advocacy, communication mastery, mentorship, and practice placements.",
+            bullets: [
+              "Monthly faculty- and practitioner-reviewed Moot Court, Mock Trial, and Debate competitions",
+              "Launching the Lawyers' English and Communication Club for legal writing, public speaking, and confidence",
+              "Structured internship and externship links, public lectures, and targeted empowerment for women law students"
+            ]
+          },
+          am: {
+            title: "ተግባራዊ የህግ ሙያ፣ ክበባት እና የሴቶች ተሳትፎ",
+            desc: "የTheory ትምህርትን ወደ ተግባራዊ የሙያ ልምምድ፣ የንግግርና ጽሑፍ ብቃት መለወጥ፣",
+            bullets: [
+              "በዓመት አንድ ጊዜ ብቻ ሳይሆን በየወሩ በመምህራንና ባለሙያዎች የሚገመገም Moot Court፣ Mock Trial እና Debate ማካሄድ",
+              "የህግ ጽሑፍ አዘገጃጀት፣ ንግግርና ክርክር የሚያዳብር Lawyers' English and Communication Club ማቋቋም",
+              "የInternship እና የ5ኛ ዓመት Externship ትስስር፣ Public Lectures እንዲሁም ሴት ተማሪዎችን ያሳተፉ የማብቃትና የልምድ ልውውጥ መድረኮች"
+            ]
+          }
+        },
+        {
+          id: "rights",
+          numeral: "03",
+          en: {
+            title: "Evidence-Based Student Rights & Accessibility",
+            desc: "Protecting student rights through documented procedures, dignified accessibility, and inclusive decisions.",
+            bullets: [
+              "Documented academic and administrative grievance committee for grading, score delays, discipline, and services",
+              "Accessible library, and persuasive request for the upgraded of computers for students with disabilities",
+              "Student-centered decision-making that brings broad student input into association priorities"
+            ]
+          },
+          am: {
+            title: "በመረጃ የተደገፈ የተማሪዎች መብት እና ተደራሽነት",
+            desc: "የተማሪዎችን መብት በስሜታዊነት ሳይሆን በሰነድና በተቋማዊ አሠራር ማስከበር፣ ተደራሽነትን ማረጋገጥና ተሳትፎን ማስፋት።",
+            bullets: [
+              "የፈተና እርማት፣ ውጤት፣ ዲሲፕሊንና አገልግሎት ቅሬታዎች በሰነድ ተመዝግበው በሕጋዊና ሰላማዊ አግባብ የሚፈቱበት የቅሬታ ኮሚቴ",
+              "ለአካል ጉዳተኛ ተማሪዎች ምቹ አገልግሎትና በህግ ላይብረሪ ያረጁ ኮምፒውተሮች እንዲተኩ መጠየቅ",
+              "በማህበሩ ዋና ዋና ውሳኔዎችና አቅጣጫዎች ላይ የተማሪዎችን ሐሳብና ተሳትፎ የሚያካትት ግልጽ አሠራር"
+            ]
+          }
+        },
+        {
+          id: "community",
+          numeral: "04",
+          en: {
+            title: "External Relations, Social Life & Alumni",
+            desc: "Connecting students across universities, alumni networks, and campus traditions that build lasting unity.",
+            bullets: [
+              "Inter-university law student ties across Tigray and Ethiopia for joint debates, exchanges, and competitions",
+              "MULSSA Cup sports tournament, community legal awareness, and well go and welcome programs",
+              "3rd-year Half-Life celebration, sustainable fundraising, and strong MULSSA Alumni engagement"
+            ]
+          },
+          am: {
+            title: "የውጭ ትስስር፣ ማህበራዊ ሕይወት እና Alumni",
+            desc: "ከሌሎች ዩኒቨርሲቲዎች፣ ከቀድሞ ተማሪዎችና በግቢ ውስጥ ካሉ ማህበራዊ መድረኮች ጋር ዘላቂ ትስስርና አንድነት መፍጠር።",
+            bullets: [
+              "ከሌሎች የኢትዮጵያና የትግራይ ዩኒቨርሲቲዎች የህግ ተማሪዎች ማህበራት ጋር የጋራ ክርክር፣ ውድድርና የልምድ ልውውጥ",
+              "የMULSSA Cup ስፖርታዊ ውድድር፣ የማህበረሰብ ንቃተ-ህግ አገልግሎት እንዲሁም የአዲስ ገቢና የተመራቂዎች መሸኛ መድረኮች",
+              "የ3ኛ ዓመት Half-Life ፕሮግራም፣ የፋይናንስ አቅም ማጠናከር እና ከMULSSA Alumni ጋር የሙያና የልምድ ትስስር"
+            ]
+          }
+        }
+      ];
+
+      const ABOUT_TRAITS = [
+        {
+          icon: "📖",
+          en: {
+            title: "My Perspective on Education",
+            desc: "Legal knowledge and wider access to education, in my view, can make a significant contribution to social change."
+          },
+          am: {
+            title: "ስለ ትምህርት ያለኝ አመለካከት",
+            desc: "የሕግ እውቀት እንዲሁም በአጠቃላይ የትምህርት ተደራሽነት ለማኅበረሰባዊ ለውጥ ትልቅ አስተዋጽኦ እንዳላቸው አምናለሁ።"
+          }
+        },
+        {
+          icon: "🎓",
+          en: {
+            title: "Education & Academic Performance",
+            desc: "I am currently a third-year regular law student at Mekelle University School of Law. My cumulative university GPA is 3.96."
+          },
+          am: {
+            title: "ትምህርትና ውጤት",
+            desc: "በመቐለ ዩኒቨርሲቲ የሕግ ኮሌጅ የ3ኛ ዓመት መደበኛ ተማሪ ነኝ። እስካሁን ያስመዘገብኩት አጠቃላይ የዩኒቨርሲቲ ውጤት (CGPA) 3.96 ነው።"
+          }
+        },
+        {
+          icon: "⚖️",
+          en: {
+            title: "Leadership Principles",
+            desc: "To me, leadership means being accountable and transparent, while listening to and serving others."
+          },
+          am: {
+            title: "የአመራር መርሆች",
+            desc: "አመራር በተጠያቂነት፣ በግልጽነት፣ ሌሎችን በማዳመጥና በማገልገል መመራት እንዳለበት አምናለሁ።"
+          }
+        },
+        {
+          icon: "🤝",
+          en: {
+            title: "Personal Values",
+            desc: "I value honesty, helping others, and working together through mutual understanding and cooperation."
+          },
+          am: {
+            title: "የግል እሴቶች",
+            desc: "ሐቀኝነትን፣ ሌሎችን መርዳትንና በመግባባት እና በትብብር መሥራትን እንደ ዋነኛ እሴቶቼ እቆጥራለሁ።"
+          }
+        },
+        {
+          icon: "🗣️",
+          en: {
+            title: "Communication & Languages",
+            desc: "I communicate with people from different backgrounds and speak Tigrinya, Amharic, and English."
+          },
+          am: {
+            title: "የግንኙነት እና ቋንቋዎች",
+            desc: "ከተለያዩ ሰዎች ጋር መግባባትና ትግርኛ፣ አማርኛ እና እንግሊዝኛ መናገር እችላለሁ።"
+          }
+        },
+        {
+          icon: "💻",
+          en: {
+            title: "Technology & Adaptability",
+            desc: "I like trying out new digital tools and can quickly adapt to new technologies."
+          },
+          am: {
+            title: "የቴክኖሎጂ ችሎታ",
+            desc: "አዳዲስ የዲጂታል መሣሪያዎችን መሞከርና አዳዲስ ቱሎችን በቶሎ የመላመድ ችሎታ አለኝ።"
+          }
+        },
+        {
+          icon: "📚",
+          en: {
+            title: "Personal Interests & Curiosity",
+            desc: "Reading, writing, and exploring new ideas are among my interests. I am always keen to learn and discover new things."
+          },
+          am: {
+            title: "የግል ፍላጎቶችና የማወቅ ጉጉት",
+            desc: "ማንበብን፣ መጻፍንና አዳዲስ ሀሳቦችን ማሰስን እወዳለሁ። አዳዲስ ነገሮችን ለመማር እና ለማወቅ ከፍተኛ ፍላጎት አለኝ።"
+          }
+        },
+
+      ];
+
+      let currentLang = "am";
+      let toastTimeoutId = null;
+      const expandedPillars = new Set(["academic"]);
+      let torches = loadTorches();
+
+      // Shows a transient pill toast and triggers a subtle crossfade on .translatable elements
+      function showLanguageToast(message) {
+        try {
+          const toastEl = document.getElementById("langToast");
+          const toastTextEl = document.getElementById("langToastText");
+          if (!toastEl || !toastTextEl) return;
+
+          toastTextEl.textContent = message;
+          toastEl.classList.add("is-visible");
+
+          document.body.classList.remove("lang-switching");
+          void document.body.offsetWidth;
+          document.body.classList.add("lang-switching");
+
+          if (toastTimeoutId) {
+            clearTimeout(toastTimeoutId);
+          }
+          toastTimeoutId = setTimeout(function () {
+            toastEl.classList.remove("is-visible");
+            document.body.classList.remove("lang-switching");
+          }, 2200);
+        } catch (err) {
+          // Graceful fallback if DOM animation fails
+        }
+      }
+
+      // Loads anonymous batch-only torch records from localStorage
+      function loadTorches() {
+        try {
+          const raw = localStorage.getItem(STORAGE_KEY);
+          if (!raw) return [];
+          const parsed = JSON.parse(raw);
+          if (!Array.isArray(parsed)) return [];
+          const validYears = new Set(["2nd Year", "3rd Year", "4th Year", "5th Year"]);
+          return parsed
+            .filter(function (item) {
+              return item && validYears.has(item.year);
+            })
+            .map(function (item) {
+              const fallbackCode = (item.id || String(Date.now()) + Math.random().toString(36).slice(2, 8))
+                .replace(/[^a-z0-9]/gi, "")
+                .slice(-4)
+                .toLowerCase()
+                .padEnd(4, "7");
+              return {
+                id: item.id || String(Date.now()) + Math.random().toString(36).slice(2, 7),
+                code: (item.code && String(item.code).trim()) ? String(item.code).trim().toLowerCase() : fallbackCode,
+                year: item.year
+              };
+            });
+        } catch (err) {
+          return [];
+        }
+      }
+
+      // Persists anonymous batch-only torch records to localStorage
+      function saveTorches() {
+        try {
+          localStorage.setItem(STORAGE_KEY, JSON.stringify(torches));
+        } catch (err) {
+          // Ignore storage quota or private mode errors gracefully
+        }
+      }
+
+      const STUDENT_ID_KEY = "mulssa_2019_student_unique_id_v1";
+
+      function generateUniqueStudentCode(existingEntries) {
+        const chars = "abcdefghjkmnpqrstuvwxyz23456789";
+        const usedCodes = new Set(
+          (existingEntries || []).map(function (e) {
+            return (e && e.code ? String(e.code) : "").toLowerCase();
+          })
+        );
+
+        let candidate = "";
+        let attempts = 0;
+        do {
+          candidate = "";
+          for (let i = 0; i < 4; i++) {
+            candidate += chars.charAt(Math.floor(Math.random() * chars.length));
+          }
+          attempts += 1;
+        } while (usedCodes.has(candidate) && attempts < 200);
+
+        return candidate || "t7k9";
+      }
+
+      // Retrieves or creates a single unique 4-character ID tied to this student's browser/device
+      function getOrCreateStudentId(existingEntries) {
+        let savedCode = null;
+        try {
+          savedCode = localStorage.getItem(STUDENT_ID_KEY);
+        } catch (err) {}
+
+        if (!savedCode) {
+          const match = document.cookie
+            .split("; ")
+            .find(function (c) {
+              return c.startsWith(STUDENT_ID_KEY + "=");
+            });
+          if (match) {
+            savedCode = decodeURIComponent(match.split("=").slice(1).join("="));
+          }
+        }
+
+        const cleanSaved = (savedCode || "").trim().toLowerCase().replace(/[^a-z0-9]/g, "");
+        if (cleanSaved.length >= 4) {
+          return cleanSaved.slice(0, 4);
+        }
+
+        const freshCode = generateUniqueStudentCode(existingEntries);
+        try {
+          localStorage.setItem(STUDENT_ID_KEY, freshCode);
+        } catch (err) {}
+        document.cookie = STUDENT_ID_KEY + "=" + encodeURIComponent(freshCode) + "; max-age=31536000; path=/; SameSite=Lax";
+        return freshCode;
+      }
+
+      // Checks both localStorage and a fallback cookie to prevent repeat torch lighting on the same browser
+      function hasLitTorch() {
+        let lsFlag = null;
+        try {
+          lsFlag = localStorage.getItem(TORCH_LOCK_KEY);
+        } catch (err) {}
+        const cookieFlag = document.cookie
+          .split("; ")
+          .some(function (c) {
+            return c.startsWith(TORCH_LOCK_KEY + "=");
+          });
+        return lsFlag === "1" || cookieFlag;
+      }
+
+      function markTorchLit(year, studentCode) {
+        try {
+          localStorage.setItem(TORCH_LOCK_KEY, "1");
+          if (year) localStorage.setItem(TORCH_LOCK_KEY + "_year", year);
+          if (studentCode) localStorage.setItem(STUDENT_ID_KEY, studentCode);
+        } catch (err) {}
+        document.cookie = TORCH_LOCK_KEY + "=1; max-age=31536000; path=/; SameSite=Lax";
+      }
+
+      function syncTorchFormLock() {
+        const copy = UI_COPY[currentLang];
+        const btn = document.getElementById("submitSupporterBtn");
+        const yearInput = document.getElementById("supporterYear");
+        if (!btn) return;
+
+        if (hasLitTorch()) {
+          btn.disabled = true;
+          btn.style.opacity = "0.65";
+          btn.style.cursor = "not-allowed";
+          btn.textContent = copy.torchAlreadyLitBtn;
+          if (yearInput) yearInput.disabled = true;
+        } else {
+          btn.disabled = false;
+          btn.style.opacity = "";
+          btn.style.cursor = "";
+          btn.textContent = copy.submitSupporterBtn;
+          if (yearInput) yearInput.disabled = false;
+        }
+      }
+
+      function formatYearLabel(yearKey) {
+        return UI_COPY[currentLang].yearOptions[yearKey] || yearKey;
+      }
+
+      function renderAboutTraits() {
+        const gridEl = document.getElementById("aboutTraitsGrid");
+        if (!gridEl) return;
+        gridEl.innerHTML = "";
+        ABOUT_TRAITS.forEach(function (trait) {
+          const tData = trait[currentLang];
+          const card = document.createElement("article");
+          card.className = "trait-card";
+
+          const icon = document.createElement("span");
+          icon.className = "trait-icon";
+          icon.setAttribute("aria-hidden", "true");
+          icon.textContent = trait.icon;
+
+          const h3 = document.createElement("h3");
+          h3.className = "trait-title";
+          h3.textContent = tData.title;
+
+          const p = document.createElement("p");
+          p.className = "trait-desc";
+          p.textContent = tData.desc;
+
+          card.appendChild(icon);
+          card.appendChild(h3);
+          card.appendChild(p);
+          gridEl.appendChild(card);
+        });
+      }
+
+      // Renders the 2x2 grid of unified core campaign pillars with expandable detail lists
+      function renderBlueprint() {
+        const copy = UI_COPY[currentLang];
+        const gridEl = document.getElementById("pillarsGrid");
+        if (!gridEl) return;
+
+        gridEl.innerHTML = "";
+        CAMPAIGN_PILLARS.forEach(function (pillar) {
+          const pData = pillar[currentLang];
+          const isExpanded = expandedPillars.has(pillar.id);
+
+          const card = document.createElement("article");
+          card.className = "pillar-card";
+
+          const header = document.createElement("div");
+          header.className = "pillar-header";
+
+          const h3 = document.createElement("h3");
+          h3.className = "pillar-card-title";
+          h3.textContent = pData.title;
+
+          const numSpan = document.createElement("span");
+          numSpan.className = "pillar-numeral";
+          numSpan.textContent = pillar.numeral;
+
+          header.appendChild(h3);
+          header.appendChild(numSpan);
+
+          const p = document.createElement("p");
+          p.className = "pillar-card-desc";
+          p.textContent = pData.desc;
+
+          const toggleBtn = document.createElement("button");
+          toggleBtn.type = "button";
+          toggleBtn.className = "pillar-toggle-btn";
+          toggleBtn.setAttribute("aria-expanded", String(isExpanded));
+          toggleBtn.textContent = isExpanded ? copy.collapseLabel : copy.expandLabel;
+          toggleBtn.addEventListener("click", function () {
+            if (expandedPillars.has(pillar.id)) {
+              expandedPillars.delete(pillar.id);
+            } else {
+              expandedPillars.add(pillar.id);
+            }
+            renderBlueprint();
+          });
+
+          card.appendChild(header);
+          card.appendChild(p);
+          card.appendChild(toggleBtn);
+
+          if (isExpanded) {
+            const ul = document.createElement("ul");
+            ul.className = "pillar-details";
+            pData.bullets.forEach(function (bulletText) {
+              const li = document.createElement("li");
+              li.textContent = bulletText;
+              ul.appendChild(li);
+            });
+            card.appendChild(ul);
+          }
+
+          gridEl.appendChild(card);
+        });
+      }
+
+      // Renders pre-election status & batch flames without revealing exact supporter numbers
+      function renderTorches(highlightId) {
+        const copy = UI_COPY[currentLang];
+        const countEl = document.getElementById("supporterCount");
+        const listEl = document.getElementById("supporterList");
+        if (!countEl || !listEl) return;
+
+        countEl.textContent = torches.length > 0
+          ? (currentLang === "am" ? "በመብራት ላይ" : "Active")
+          : (currentLang === "am" ? "ዝግጁ" : "Ready");
+
+        listEl.innerHTML = "";
+        if (torches.length === 0) {
+          const emptyLi = document.createElement("li");
+          emptyLi.className = "wall-empty";
+          emptyLi.textContent = copy.wallEmpty;
+          listEl.appendChild(emptyLi);
+          const breakdownElEmpty = document.getElementById("batchBreakdownBar");
+          if (breakdownElEmpty) breakdownElEmpty.innerHTML = "";
+          return;
+        }
+
+        torches.forEach(function (entry) {
+          const li = document.createElement("li");
+          li.className = "supporter-item" + (highlightId && entry.id === highlightId ? " new-supporter" : "");
+
+          const codeBadge = (entry.code || "torch").toLowerCase();
+          const batchSpan = document.createElement("span");
+          batchSpan.className = "supporter-batch-label";
+          batchSpan.textContent = "🔥 " + codeBadge + " " + formatYearLabel(entry.year);
+
+          const badgeSpan = document.createElement("span");
+          badgeSpan.className = "supporter-year-badge";
+          badgeSpan.textContent = copy.torchLitLabel;
+
+          li.appendChild(batchSpan);
+          li.appendChild(badgeSpan);
+          listEl.appendChild(li);
+        });
+
+        const breakdownEl = document.getElementById("batchBreakdownBar");
+        if (breakdownEl) {
+          breakdownEl.innerHTML = "";
+          const order = ["2nd Year", "3rd Year", "4th Year", "5th Year"];
+          order.forEach(function (yr) {
+            const hasBatch = torches.some(function (t) { return t.year === yr; });
+            if (hasBatch) {
+              const pill = document.createElement("span");
+              pill.style.cssText = "display:inline-flex;align-items:center;gap:5px;padding:4px 10px;border-radius:999px;background:rgba(5,13,26,0.75);border:1px solid rgba(212,175,55,0.28);color:var(--gold-200);font-size:0.76rem;font-weight:700;";
+              pill.textContent = formatYearLabel(yr) + (currentLang === "am" ? " • ተሳትፏል" : " • Lit");
+              breakdownEl.appendChild(pill);
+            }
+          });
+        }
+      }
+
+      // Triggers golden pulse and rising golden spark particles when a torch is lit
+      function triggerTorchEffect() {
+        const banner = document.getElementById("counterBanner");
+        const sparkLayer = document.getElementById("sparkLayer");
+        if (!banner || !sparkLayer) return;
+
+        banner.classList.remove("lit-pulse");
+        void banner.offsetWidth;
+        banner.classList.add("lit-pulse");
+
+        for (let i = 0; i < 12; i++) {
+          const spark = document.createElement("span");
+          spark.className = "gold-spark";
+          const leftPct = 15 + Math.random() * 70;
+          const topPct = 45 + Math.random() * 40;
+          const dx = ((Math.random() - 0.5) * 70).toFixed(1) + "px";
+          const dy = (-28 - Math.random() * 48).toFixed(1) + "px";
+          spark.style.left = leftPct + "%";
+          spark.style.top = topPct + "%";
+          spark.style.setProperty("--dx", dx);
+          spark.style.setProperty("--dy", dy);
+          sparkLayer.appendChild(spark);
+
+          setTimeout(function () {
+            if (spark.parentNode) {
+              spark.parentNode.removeChild(spark);
+            }
+          }, 1000);
+        }
+      }
+
+      // Updates all localized copy across the interface
+      function applyLanguage(lang, notifyUser) {
+        currentLang = lang === "en" ? "en" : "am";
+        const copy = UI_COPY[currentLang];
+
+        document.documentElement.lang = copy.htmlLang;
+        document.body.classList.toggle("lang-am", currentLang === "am");
+
+        document.getElementById("btnLangAm").setAttribute("aria-pressed", String(currentLang === "am"));
+        document.getElementById("btnLangEn").setAttribute("aria-pressed", String(currentLang === "en"));
+
+        document.getElementById("headerOrgTitle").textContent = copy.headerOrgTitle;
+        document.getElementById("headerOrgSub").textContent = copy.headerOrgSub;
+        document.getElementById("roleBadge").textContent = copy.roleBadge;
+        document.getElementById("heroCandidateName").textContent = copy.heroCandidateName;
+        document.getElementById("heroSlogan").textContent = copy.heroSlogan;
+        document.getElementById("ctaAbout").textContent = copy.ctaAbout;
+        document.getElementById("ctaBlueprint").textContent = copy.ctaBlueprint;
+
+        document.getElementById("aboutKicker").textContent = copy.aboutKicker;
+        document.getElementById("aboutSectionTitle").textContent = copy.aboutSectionTitle;
+        document.getElementById("ctaLightTorch").textContent = copy.ctaLightTorch;
+        document.getElementById("ctaShareJump").textContent = copy.ctaShareJump;
+
+        document.getElementById("blueprintKicker").textContent = copy.blueprintKicker;
+        document.getElementById("blueprintSectionTitle").textContent = copy.blueprintSectionTitle;
+
+        document.getElementById("heroTorchTitle").textContent = copy.heroTorchTitle;
+        document.getElementById("supporterKicker").textContent = copy.supporterKicker;
+        document.getElementById("supporterSectionTitle").textContent = copy.supporterSectionTitle;
+        document.getElementById("supporterLead").textContent = copy.supporterLead;
+        document.getElementById("counterLabel").textContent = copy.counterLabel;
+        document.getElementById("labelSupporterYear").textContent = copy.labelSupporterYear;
+
+        document.getElementById("optYear2").textContent = copy.yearOptions["2nd Year"];
+        document.getElementById("optYear3").textContent = copy.yearOptions["3rd Year"];
+        document.getElementById("optYear4").textContent = copy.yearOptions["4th Year"];
+        document.getElementById("optYear5").textContent = copy.yearOptions["5th Year"];
+
+        document.getElementById("submitSupporterBtn").textContent = copy.submitSupporterBtn;
+        document.getElementById("wallTitle").textContent = copy.wallTitle;
+
+        document.getElementById("shareKicker").textContent = copy.shareKicker;
+        document.getElementById("shareSectionTitle").textContent = copy.shareSectionTitle;
+        document.getElementById("shareLead").textContent = copy.shareLead;
+        document.getElementById("summaryLabel").textContent = copy.summaryLabel;
+        document.getElementById("summaryText").value = copy.summaryText;
+        document.getElementById("copySummaryBtn").textContent = copy.copySummaryBtn;
+        document.getElementById("nativeShareBtn").textContent = copy.nativeShareBtn;
+        document.getElementById("shareFeedback").textContent = "";
+        document.getElementById("formError").textContent = "";
+
+        document.getElementById("footerOrg").textContent = copy.footerOrg;
+        document.getElementById("footerCandidate").textContent = copy.footerCandidate;
+
+        renderAboutTraits();
+        renderBlueprint();
+        renderTorches(null);
+        syncTorchFormLock();
+
+        if (notifyUser) {
+          showLanguageToast(copy.switchNotice);
+        }
+      }
+
+      // Copies text with Clipboard API first and execCommand fallback for restricted frames
+      function copySummaryToClipboard(text, onSuccess, onFallback) {
+        if (navigator.clipboard && typeof navigator.clipboard.writeText === "function") {
+          navigator.clipboard.writeText(text).then(onSuccess).catch(function () {
+            const ta = document.getElementById("summaryText");
+            ta.select();
+            try {
+              document.execCommand("copy");
+              onSuccess();
+            } catch (e) {
+              onFallback();
+            }
+          });
+        } else {
+          const ta = document.getElementById("summaryText");
+          ta.select();
+          try {
+            document.execCommand("copy");
+            onSuccess();
+          } catch (e) {
+            onFallback();
+          }
+        }
+      }
+
+      // Language toggle handlers
+      document.getElementById("btnLangAm").addEventListener("click", function () {
+        applyLanguage("am", true);
+      });
+
+      document.getElementById("btnLangEn").addEventListener("click", function () {
+        applyLanguage("en", true);
+      });
+
+      document.getElementById("dismissLangToast").addEventListener("click", function () {
+        const toastEl = document.getElementById("langToast");
+        if (toastTimeoutId) {
+          clearTimeout(toastTimeoutId);
+          toastTimeoutId = null;
+        }
+        if (toastEl) {
+          toastEl.classList.remove("is-visible");
+        }
+      });
+
+      // Anonymous batch-only supporter form submission handler
+      document.getElementById("supporterForm").addEventListener("submit", function (event) {
+        event.preventDefault();
+        const copy = UI_COPY[currentLang];
+        const yearInput = document.getElementById("supporterYear");
+        const errorEl = document.getElementById("formError");
+
+        if (hasLitTorch()) {
+          errorEl.textContent = copy.errAlreadyLit;
+          syncTorchFormLock();
+          return;
+        }
+
+        const selectedYear = yearInput.value;
+        const allowedYears = new Set(["2nd Year", "3rd Year", "4th Year", "5th Year"]);
+
+        if (!allowedYears.has(selectedYear)) {
+          errorEl.textContent = copy.errInvalidYear;
+          yearInput.focus();
+          return;
+        }
+
+        errorEl.textContent = "";
+        const studentCode = getOrCreateStudentId(torches);
+        const alreadyInList = torches.some(function (item) {
+          return (item.code || "").toLowerCase() === studentCode;
+        });
+
+        if (alreadyInList) {
+          errorEl.textContent = copy.errAlreadyLit;
+          markTorchLit(selectedYear, studentCode);
+          syncTorchFormLock();
+          return;
+        }
+
+        const newEntry = {
+          id: "student-" + studentCode,
+          code: studentCode,
+          year: selectedYear
+        };
+
+        torches = [newEntry].concat(torches);
+        saveTorches();
+        markTorchLit(selectedYear, studentCode);
+        renderTorches(newEntry.id);
+        syncTorchFormLock();
+        triggerTorchEffect();
+      });
+
+      // One-click copy handler
+      document.getElementById("copySummaryBtn").addEventListener("click", function () {
+        const copy = UI_COPY[currentLang];
+        const text = document.getElementById("summaryText").value;
+        const feedbackEl = document.getElementById("shareFeedback");
+
+        copySummaryToClipboard(
+          text,
+          function () {
+            feedbackEl.textContent = copy.copiedFeedback;
+          },
+          function () {
+            feedbackEl.textContent = copy.copyFallbackFeedback;
+          }
+        );
+      });
+
+      // Native Web Share API handler with clipboard fallback
+      document.getElementById("nativeShareBtn").addEventListener("click", function () {
+        const copy = UI_COPY[currentLang];
+        const text = document.getElementById("summaryText").value;
+        const feedbackEl = document.getElementById("shareFeedback");
+
+        if (typeof navigator.share === "function") {
+          navigator.share({
+            title: "Biniam Tesfay Gebreslase: MULSSA Presidential Campaign (2019 E.C.)",
+            text: text
+          }).then(function () {
+            feedbackEl.textContent = copy.sharedFeedback;
+          }).catch(function () {
+            // User dismissed the share sheet
+          });
+        } else {
+          copySummaryToClipboard(
+            text,
+            function () {
+              feedbackEl.textContent = copy.copiedFeedback;
+            },
+            function () {
+              feedbackEl.textContent = copy.copyFallbackFeedback;
+            }
+          );
+        }
+      });
+
+      // Initial render in Amharic without triggering the switch toast on load
+      applyLanguage("am", false);
+    })();
+  </script>
+</body>
+</html>
