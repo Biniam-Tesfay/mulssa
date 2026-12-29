@@ -579,7 +579,7 @@
 
     .metric-value {
       display: block;
-      font-family: "Cinzel", "Plus Jakarta Sans", sans-serif;
+      font-family: "Plus Jakarta Sans", sans-serif;
       font-size: clamp(1.1rem, 2.8vw, 1.45rem);
       font-weight: 800;
       color: var(--gold-300);
@@ -825,7 +825,7 @@
     }
 
     .counter-number {
-      font-family: "Cinzel", "Plus Jakarta Sans", sans-serif;
+      font-family: "Plus Jakarta Sans", sans-serif;
       font-size: clamp(1.85rem, 4vw, 2.5rem);
       font-weight: 800;
       color: var(--white);
@@ -1480,7 +1480,7 @@
             title: "የአካዳሚክ ጥራት፣ Exit Exam እና የህግ ቤተ-መጻሕፍት",
             desc: "የንባብ ግብዓቶችን፣ የፈተና ዝግጅትን እና እርስ በርስ የመረዳዳት ባህልን በተቋማዊ ድጋፍ ማጠናከር።",
             bullets: [
-              "የህግ ቤተ-መጻሕፍት ለ24 ሰዓት እና በካሌንደር ቀናት ክፍት እንዲሆን ማድረግ። የሶኬት፣ የቦታና የጫጫታ ችግሮችንፕም እንዲፈቱ መስራት",
+              "የህግ ቤተ-መጻሕፍት ለ24 ሰዓት እና በካሌንደር ቀናት ክፍት እንዲሆን ማድረግ። የሶኬት፣ የቦታና የጫጫታ ችግሮችንም እንዲፈቱ መስራት",
               "ተዘግቶ የሚገኘውን የዲጂታል ላይብረሪ እና የexit exam ተፈታኝ ተማሪዎች ላይብረሪ ማስጀመር።",
               "በ3ኛ፣ 4ኛ እና 5ኛ ዓመት ተማሪዎች የሚመሩ Tutorial ፕሮግራሞችን ማዘጋጀት፣ ያረጁ መጻሕፍት እንዲተኩ እና የኢንተርኔት አገልግሎት እንዲሻሻል ለኮሌጁ ጥያቄ ማቅረብና ተከታታይ ክትትል ማድረግ።"
             ]
@@ -1665,32 +1665,54 @@
         }
       }
 
-      // Loads anonymous batch-only torch records from localStorage
+      function normalizeTorchList(parsed) {
+        if (!Array.isArray(parsed)) return [];
+        const validYears = new Set(["2nd Year", "3rd Year", "4th Year", "5th Year"]);
+        return parsed
+          .filter(function (item) {
+            return item && validYears.has(item.year);
+          })
+          .map(function (item) {
+            const fallbackCode = (item.id || String(Date.now()) + Math.random().toString(36).slice(2, 8))
+              .replace(/[^a-z0-9]/gi, "")
+              .slice(-4)
+              .toLowerCase()
+              .padEnd(4, "7");
+            return {
+              id: item.id || String(Date.now()) + Math.random().toString(36).slice(2, 7),
+              code: (item.code && String(item.code).trim()) ? String(item.code).trim().toLowerCase() : fallbackCode,
+              year: item.year
+            };
+          });
+      }
+
+      // Loads cached anonymous batch-only torch records from localStorage
       function loadTorches() {
         try {
           const raw = localStorage.getItem(STORAGE_KEY);
           if (!raw) return [];
-          const parsed = JSON.parse(raw);
-          if (!Array.isArray(parsed)) return [];
-          const validYears = new Set(["2nd Year", "3rd Year", "4th Year", "5th Year"]);
-          return parsed
-            .filter(function (item) {
-              return item && validYears.has(item.year);
-            })
-            .map(function (item) {
-              const fallbackCode = (item.id || String(Date.now()) + Math.random().toString(36).slice(2, 8))
-                .replace(/[^a-z0-9]/gi, "")
-                .slice(-4)
-                .toLowerCase()
-                .padEnd(4, "7");
-              return {
-                id: item.id || String(Date.now()) + Math.random().toString(36).slice(2, 7),
-                code: (item.code && String(item.code).trim()) ? String(item.code).trim().toLowerCase() : fallbackCode,
-                year: item.year
-              };
-            });
+          return normalizeTorchList(JSON.parse(raw));
         } catch (err) {
           return [];
+        }
+      }
+
+      // Fetches shared torches from /api/torch and syncs local cache
+      async function fetchSharedTorches() {
+        try {
+          const response = await fetch("/api/torch", {
+            method: "GET",
+            headers: { "Accept": "application/json" }
+          });
+          if (!response.ok) return;
+          const data = await response.json();
+          if (data && data.ok && Array.isArray(data.torches)) {
+            torches = normalizeTorchList(data.torches);
+            saveTorches();
+            renderTorches(null);
+          }
+        } catch (err) {
+          // Keep cached local torches if offline or previewing without backend
         }
       }
 
@@ -2096,11 +2118,12 @@
         }
       });
 
-      // Anonymous batch-only supporter form submission handler
-      document.getElementById("supporterForm").addEventListener("submit", function (event) {
+      // Anonymous batch-only supporter form submission handler synced with /api/torch
+      document.getElementById("supporterForm").addEventListener("submit", async function (event) {
         event.preventDefault();
         const copy = UI_COPY[currentLang];
         const yearInput = document.getElementById("supporterYear");
+        const submitBtn = document.getElementById("submitSupporterBtn");
         const errorEl = document.getElementById("formError");
 
         if (hasLitTorch()) {
@@ -2131,18 +2154,60 @@
           return;
         }
 
-        const newEntry = {
-          id: "student-" + studentCode,
-          code: studentCode,
-          year: selectedYear
-        };
+        submitBtn.disabled = true;
 
-        torches = [newEntry].concat(torches);
-        saveTorches();
-        markTorchLit(selectedYear, studentCode);
-        renderTorches(newEntry.id);
-        syncTorchFormLock();
-        triggerTorchEffect();
+        try {
+          const response = await fetch("/api/torch", {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({
+              year: selectedYear,
+              code: studentCode
+            })
+          });
+
+          const data = await response.json().catch(function () {
+            return {};
+          });
+
+          if (response.status === 409 || (data && data.code === "ALREADY_LIT")) {
+            if (Array.isArray(data.torches)) {
+              torches = normalizeTorchList(data.torches);
+              saveTorches();
+              renderTorches(null);
+            }
+            errorEl.textContent = copy.errAlreadyLit;
+            markTorchLit(selectedYear, studentCode);
+            syncTorchFormLock();
+            return;
+          }
+
+          if (!response.ok || !data.ok) {
+            throw new Error(data.error || "Failed to light torch");
+          }
+
+          const newEntry = data.entry || {
+            id: "student-" + studentCode,
+            code: studentCode,
+            year: selectedYear
+          };
+
+          torches = Array.isArray(data.torches)
+            ? normalizeTorchList(data.torches)
+            : [newEntry].concat(torches);
+
+          saveTorches();
+          markTorchLit(selectedYear, studentCode);
+          renderTorches(newEntry.id);
+          syncTorchFormLock();
+          triggerTorchEffect();
+        } catch (err) {
+          errorEl.textContent =
+            currentLang === "am"
+              ? "ችቦውን ማብራት አልተቻለም። እባክዎ እንደገና ይሞክሩ።"
+              : "Could not light the torch right now. Please try again.";
+          submitBtn.disabled = false;
+        }
       });
 
       // One-click copy handler
@@ -2190,8 +2255,9 @@
         }
       });
 
-      // Initial render in Amharic without triggering the switch toast on load
+      // Initial render in Amharic without triggering the switch toast on load, then sync from /api/torch
       applyLanguage("am", false);
+      fetchSharedTorches();
     })();
   </script>
 </body>
