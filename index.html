@@ -11,28 +11,31 @@
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Ethiopic:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <style>
     :root {
-      --navy-950: #050d1a;
-      --navy-900: #0a192f;
-      --navy-800: #112647;
-      --navy-700: #193663;
-      --slate-200: #e2e8f0;
-      --slate-300: #cbd5e1;
-      --slate-400: #94a3b8;
-      --slate-100: #f1f5f9;
-      --white: #ffffff;
-      --gold-500: #d4af37;
-      --gold-400: #e5c158;
-      --gold-300: #f3dc8c;
-      --gold-200: #faecc0;
-      --gold-glow: rgba(212, 175, 55, 0.22);
-      --gold-soft: rgba(212, 175, 55, 0.10);
-      --border-subtle: rgba(212, 175, 55, 0.24);
-      --border-strong: rgba(212, 175, 55, 0.55);
-      --emerald-400: #34d399;
+      --navy-950: #0b1a33;
+      --navy-900: #0f2342;
+      --navy-800: #1a335c;
+      --navy-700: #284778;
+      --slate-200: #334155;
+      --slate-300: #475569;
+      --slate-400: #64748b;
+      --slate-100: #0f172a;
+      --white: #0b1a33;
+      --surface-bg: #f6f8fb;
+      --surface-card: #ffffff;
+      --surface-alt: #f1f4f9;
+      --gold-500: #b8911e;
+      --gold-400: #c9a12b;
+      --gold-300: #9a7410;
+      --gold-200: #7c5c08;
+      --gold-glow: rgba(184, 145, 30, 0.18);
+      --gold-soft: rgba(212, 175, 55, 0.14);
+      --border-subtle: rgba(15, 35, 66, 0.12);
+      --border-strong: rgba(184, 145, 30, 0.45);
+      --emerald-400: #059669;
       --radius-sm: 10px;
       --radius-md: 16px;
       --radius-lg: 22px;
-      --shadow-card: 0 18px 40px -18px rgba(0, 0, 0, 0.65);
+      --shadow-card: 0 12px 30px -14px rgba(15, 35, 66, 0.12), 0 2px 8px -2px rgba(15, 35, 66, 0.05);
       --transition: 220ms cubic-bezier(0.22, 1, 0.36, 1);
     }
 
@@ -51,7 +54,7 @@
       min-height: 100vh;
       overflow-x: hidden;
       background:
-        radial-gradient(circle at 50% 0%, rgba(25, 54, 99, 0.55) 0%, rgba(10, 25, 47, 0.94) 48%, var(--navy-950) 100%);
+        radial-gradient(circle at 50% 0%, rgba(212, 175, 55, 0.09) 0%, #f6f8fb 42%, #eef2f7 100%);
       color: var(--slate-100);
       font-family: "Plus Jakarta Sans", "GeezAble", "Geez Able", "Noto Sans Ethiopic", system-ui, -apple-system, sans-serif;
       line-height: 1.65;
@@ -91,7 +94,7 @@
       z-index: 50;
       backdrop-filter: blur(14px);
       -webkit-backdrop-filter: blur(14px);
-      background: rgba(5, 13, 26, 0.86);
+      background: rgba(255, 255, 255, 0.92);
       border-bottom: 1px solid var(--border-subtle);
     }
 
@@ -146,7 +149,7 @@
     .lang-toggle {
       display: inline-flex;
       align-items: center;
-      background: var(--navy-800);
+      background: var(--surface-alt);
       border: 1px solid var(--border-subtle);
       border-radius: 999px;
       padding: 2px;
@@ -170,8 +173,8 @@
     }
 
     .lang-btn[aria-pressed="true"] {
-      background: linear-gradient(135deg, var(--gold-400), var(--gold-500));
-      color: var(--navy-950);
+      background: linear-gradient(135deg, #d4af37, #b8911e);
+      color: #ffffff;
       box-shadow: 0 2px 10px rgba(212, 175, 55, 0.35);
     }
 
@@ -187,9 +190,9 @@
       max-width: calc(100vw - 32px);
       padding: 7px 14px;
       border-radius: 999px;
-      background: rgba(10, 25, 47, 0.94);
-      border: 1px solid var(--border-subtle);
-      color: var(--slate-200);
+      background: rgba(255, 255, 255, 0.97);
+      border: 1px solid var(--border-strong);
+      color: var(--navy-900);
       font-size: 0.8rem;
       font-weight: 600;
       box-shadow: 0 8px 22px rgba(0, 0, 0, 0.45);
@@ -254,7 +257,7 @@
       align-items: center;
       justify-content: center;
       border-radius: 50%;
-      background: radial-gradient(circle at 50% 35%, rgba(212, 175, 55, 0.18), rgba(10, 25, 47, 0.96) 72%);
+      background: radial-gradient(circle at 50% 35%, rgba(255, 249, 224, 1), rgba(244, 236, 209, 0.92) 72%);
       border: 1.5px solid var(--border-strong);
       box-shadow: 0 0 28px var(--gold-glow), inset 0 0 18px rgba(212, 175, 55, 0.14);
       flex-shrink: 0;
@@ -284,6 +287,7 @@
       height: 100%;
       display: block;
       overflow: visible;
+      filter: drop-shadow(0 2px 4px rgba(107, 74, 6, 0.24));
     }
 
     /* Hero Section */
@@ -293,7 +297,7 @@
     }
 
     .hero-panel {
-      background: linear-gradient(155deg, rgba(17, 38, 71, 0.92), rgba(7, 18, 36, 0.97));
+      background: linear-gradient(155deg, #ffffff, #f8fafd);
       border: 1px solid var(--border-strong);
       border-radius: var(--radius-lg);
       padding: 24px 18px;
@@ -384,7 +388,7 @@
       max-width: 100%;
       padding: 8px 16px;
       border-radius: var(--radius-sm);
-      background: rgba(5, 13, 26, 0.72);
+      background: #f1f5f9;
       border: 1px solid var(--border-subtle);
       color: var(--slate-200);
       font-size: 0.9rem;
@@ -392,7 +396,6 @@
       margin-bottom: 16px;
     }
 
-    /* Uniform CGPA styling matching surrounding credentials text with no glow or gold boost */
     .credentials-pill .cgpa-text {
       color: inherit;
       font-weight: inherit;
@@ -451,9 +454,9 @@
     }
 
     .btn-gold {
-      border: 1px solid var(--gold-300);
-      background: linear-gradient(135deg, var(--gold-300), var(--gold-500));
-      color: var(--navy-950);
+      border: 1px solid #b8911e;
+      background: linear-gradient(135deg, #d4af37, #b8911e);
+      color: #ffffff;
       box-shadow: 0 8px 24px rgba(212, 175, 55, 0.28);
     }
 
@@ -464,13 +467,13 @@
 
     .btn-outline {
       border: 1px solid var(--border-strong);
-      background: rgba(17, 38, 71, 0.72);
-      color: var(--gold-200);
+      background: #ffffff;
+      color: var(--navy-900);
     }
 
     .btn-outline:hover {
-      background: rgba(25, 54, 99, 0.92);
-      border-color: var(--gold-400);
+      background: #fdf9ec;
+      border-color: #b8911e;
     }
 
     /* Sections */
@@ -528,7 +531,7 @@
     }
 
     .about-story-card {
-      background: linear-gradient(155deg, rgba(17, 38, 71, 0.90), rgba(7, 18, 36, 0.97));
+      background: #ffffff;
       border: 1px solid var(--border-strong);
       border-radius: var(--radius-lg);
       padding: 24px 22px;
@@ -567,7 +570,7 @@
     }
 
     .metric-box {
-      background: rgba(5, 13, 26, 0.72);
+      background: #f1f5f9;
       border: 1px solid var(--border-subtle);
       border-radius: var(--radius-sm);
       padding: 12px 8px;
@@ -605,7 +608,7 @@
     }
 
     .trait-card {
-      background: linear-gradient(160deg, rgba(17, 38, 71, 0.80), rgba(7, 18, 36, 0.94));
+      background: #ffffff;
       border: 1px solid var(--border-subtle);
       border-radius: var(--radius-md);
       padding: 16px 18px;
@@ -663,7 +666,7 @@
     .pillar-card {
       display: flex;
       flex-direction: column;
-      background: linear-gradient(160deg, rgba(17, 38, 71, 0.88), rgba(7, 18, 36, 0.96));
+      background: #ffffff;
       border: 1px solid var(--border-subtle);
       border-top: 3px solid var(--gold-400);
       border-radius: var(--radius-md);
@@ -772,7 +775,7 @@
       gap: 16px;
       padding: 18px 20px;
       border-radius: var(--radius-lg);
-      background: linear-gradient(135deg, rgba(212, 175, 55, 0.16), rgba(17, 38, 71, 0.92));
+      background: linear-gradient(135deg, #fdf8e6, #ffffff);
       border: 1px solid var(--border-strong);
       margin-bottom: 18px;
       overflow: hidden;
@@ -834,7 +837,7 @@
     .supporter-form-card,
     .wall-card {
       position: relative;
-      background: rgba(17, 38, 71, 0.82);
+      background: #ffffff;
       border: 1px solid var(--border-subtle);
       border-radius: var(--radius-lg);
       padding: 20px;
@@ -860,8 +863,8 @@
       padding: 10px 14px;
       border-radius: var(--radius-sm);
       border: 1px solid rgba(212, 175, 55, 0.35);
-      background: rgba(5, 13, 26, 0.85);
-      color: var(--white);
+      background: #ffffff;
+      color: var(--navy-950);
       font-family: "Plus Jakarta Sans", "GeezAble", "Geez Able", "Noto Sans Ethiopic", sans-serif;
       font-size: 0.96rem;
       transition: border-color var(--transition), box-shadow var(--transition);
@@ -876,7 +879,7 @@
     .form-error {
       margin: 8px 0 0;
       font-size: 0.84rem;
-      color: #fca5a5;
+      color: #b91c1c;
       min-height: 20px;
     }
 
@@ -922,7 +925,7 @@
       gap: 12px;
       padding: 12px 14px;
       border-radius: var(--radius-md);
-      background: rgba(5, 13, 26, 0.72);
+      background: #f1f5f9;
       border: 1px solid var(--border-subtle);
     }
 
@@ -993,7 +996,7 @@
 
     /* Share / Copy Summary Idea Box */
     .share-card {
-      background: linear-gradient(145deg, rgba(17, 38, 71, 0.88), rgba(10, 25, 47, 0.96));
+      background: linear-gradient(145deg, #ffffff, #f8fafd);
       border: 1px solid var(--border-strong);
       border-radius: var(--radius-lg);
       padding: 22px;
@@ -1006,7 +1009,7 @@
       padding: 14px;
       border-radius: var(--radius-sm);
       border: 1px solid var(--border-subtle);
-      background: rgba(5, 13, 26, 0.78);
+      background: #f8fafc;
       color: var(--slate-200);
       font-family: "Plus Jakarta Sans", "GeezAble", "Geez Able", "Noto Sans Ethiopic", sans-serif;
       font-size: 0.92rem;
@@ -1131,24 +1134,24 @@
                 <div class="torch-emblem torch-emblem--hero" aria-hidden="true">
                   <svg viewBox="0 0 96 96" fill="none" xmlns="http://www.w3.org/2000/svg">
                     <defs>
-                      <linearGradient id="torchFlameOuterHero" x1="48" y1="8" x2="48" y2="44" gradientUnits="userSpaceOnUse">
-                        <stop offset="0%" stop-color="#FFF9CC" />
-                        <stop offset="45%" stop-color="#E5C158" />
-                        <stop offset="100%" stop-color="#B38212" />
+                      <linearGradient id="torchFlameOuterHero" x1="48" y1="7" x2="48" y2="45" gradientUnits="userSpaceOnUse">
+                        <stop offset="0%" stop-color="#F59E0B" />
+                        <stop offset="45%" stop-color="#D97706" />
+                        <stop offset="100%" stop-color="#92400E" />
                       </linearGradient>
                       <linearGradient id="torchFlameTongueHero" x1="36" y1="16" x2="62" y2="42" gradientUnits="userSpaceOnUse">
-                        <stop offset="0%" stop-color="#F7E292" />
-                        <stop offset="100%" stop-color="#C89B20" />
+                        <stop offset="0%" stop-color="#FBBF24" />
+                        <stop offset="100%" stop-color="#B45309" />
                       </linearGradient>
-                      <linearGradient id="torchFlameCoreHero" x1="48" y1="15" x2="48" y2="39" gradientUnits="userSpaceOnUse">
-                        <stop offset="0%" stop-color="#FFFFFF" />
-                        <stop offset="60%" stop-color="#FCE594" />
-                        <stop offset="100%" stop-color="#D4AF37" />
+                      <linearGradient id="torchFlameCoreHero" x1="48" y1="14" x2="48" y2="40" gradientUnits="userSpaceOnUse">
+                        <stop offset="0%" stop-color="#FEF08A" />
+                        <stop offset="55%" stop-color="#FBBF24" />
+                        <stop offset="100%" stop-color="#D97706" />
                       </linearGradient>
                       <linearGradient id="torchHolderMetalHero" x1="27" y1="43" x2="69" y2="91" gradientUnits="userSpaceOnUse">
-                        <stop offset="0%" stop-color="#F9E8A6" />
-                        <stop offset="50%" stop-color="#D4AF37" />
-                        <stop offset="100%" stop-color="#855F0E" />
+                        <stop offset="0%" stop-color="#D9A726" />
+                        <stop offset="50%" stop-color="#B48312" />
+                        <stop offset="100%" stop-color="#6B4A06" />
                       </linearGradient>
                       <linearGradient id="torchHolderHighlightHero" x1="38" y1="44" x2="50" y2="90" gradientUnits="userSpaceOnUse">
                         <stop offset="0%" stop-color="#FFF9D6" stop-opacity="0.94" />
@@ -1197,7 +1200,6 @@
         <div class="section-header">
           <span class="section-kicker translatable" id="aboutKicker">እጩዎን በቅርበት ይወቁ</span>
           <h2 class="section-title translatable" id="aboutSectionTitle">ቢንያም ተስፋይ ማን ነው?</h2>
-
         </div>
 
         <div class="about-traits-grid translatable" id="aboutTraitsGrid" aria-live="polite" style="grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));"></div>
@@ -1210,7 +1212,6 @@
         <div class="section-header">
           <span class="section-kicker translatable" id="blueprintKicker">የቢንያም ፕሮፖዛል ዋና ዋና የትኩረት አቅጣጫዎች</span>
           <h2 class="section-title translatable" id="blueprintSectionTitle">ዋና የትኩረት አቅጣጫዎች</h2>
-
         </div>
 
         <div class="pillars-grid translatable" id="pillarsGrid" aria-live="polite"></div>
@@ -1234,20 +1235,20 @@
             <span class="torch-emblem torch-emblem--counter" aria-hidden="true">
               <svg viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
                 <defs>
-                  <linearGradient id="torchFlameOuterCnt" x1="40" y1="6" x2="40" y2="36" gradientUnits="userSpaceOnUse">
-                    <stop offset="0%" stop-color="#FFF7C4" />
-                    <stop offset="48%" stop-color="#E5C158" />
-                    <stop offset="100%" stop-color="#B88714" />
+                  <linearGradient id="torchFlameOuterCnt" x1="40" y1="6" x2="40" y2="38" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stop-color="#F59E0B" />
+                    <stop offset="48%" stop-color="#D97706" />
+                    <stop offset="100%" stop-color="#92400E" />
                   </linearGradient>
-                  <linearGradient id="torchFlameInnerCnt" x1="40" y1="12" x2="40" y2="33" gradientUnits="userSpaceOnUse">
-                    <stop offset="0%" stop-color="#FFFFFF" />
-                    <stop offset="65%" stop-color="#F7E08C" />
-                    <stop offset="100%" stop-color="#D4AF37" />
+                  <linearGradient id="torchFlameInnerCnt" x1="40" y1="12" x2="40" y2="34" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stop-color="#FEF08A" />
+                    <stop offset="65%" stop-color="#FBBF24" />
+                    <stop offset="100%" stop-color="#D97706" />
                   </linearGradient>
                   <linearGradient id="torchHolderMetalCnt" x1="22" y1="36" x2="58" y2="76" gradientUnits="userSpaceOnUse">
-                    <stop offset="0%" stop-color="#F9E8A6" />
-                    <stop offset="52%" stop-color="#D4AF37" />
-                    <stop offset="100%" stop-color="#8A6510" />
+                    <stop offset="0%" stop-color="#D9A726" />
+                    <stop offset="52%" stop-color="#B48312" />
+                    <stop offset="100%" stop-color="#6B4A06" />
                   </linearGradient>
                   <linearGradient id="torchHolderHighlightCnt" x1="32" y1="36" x2="42" y2="75" gradientUnits="userSpaceOnUse">
                     <stop offset="0%" stop-color="#FFF8D2" stop-opacity="0.92" />
@@ -1275,7 +1276,7 @@
               <span class="counter-label" id="counterLabel">ችቦውን በማብራት ድጋፍዎን ያሳዩኝ</span>
             </div>
           </div>
-          <div class="counter-number" id="supporterCount" aria-live="polite" style="font-size: 0.85rem; font-family: inherit; padding: 7px 12px; border-radius: 999px; background: rgba(5, 13, 26, 0.72); border: 1px solid rgba(212, 175, 55, 0.35); color: var(--gold-300); letter-spacing: 0.02em;">🔒</div>
+          <div class="counter-number" id="supporterCount" aria-live="polite" style="font-size: 0.85rem; font-family: inherit; padding: 7px 12px; border-radius: 999px; background: #f1f5f9; border: 1px solid rgba(212, 175, 55, 0.35); color: var(--gold-300); letter-spacing: 0.02em;">🔒</div>
         </div>
 
         <div class="supporter-layout">
@@ -1332,11 +1333,12 @@
         </div>
       </div>
     </section>
+
     <!-- Closing Slogan Banner -->
     <section class="section" style="padding: 34px 0; text-align: center; border-bottom: 0;">
       <div class="container">
-        <div style="background: linear-gradient(145deg, rgba(17, 38, 71, 0.88), rgba(10, 25, 47, 0.96)); border: 1px solid var(--border-strong); border-radius: var(--radius-lg); padding: 26px 22px; box-shadow: var(--shadow-card);">
-          <p class="hero-slogan translatable" id="heroSlogan" style="margin: 0 auto; font-size: clamp(1rem, 2.2vw, 1.18rem); color: var(--gold-200); max-width: 760px;">
+        <div style="background: linear-gradient(145deg, #ffffff, #f8fafd); border: 1px solid var(--border-strong); border-radius: var(--radius-lg); padding: 26px 22px; box-shadow: var(--shadow-card);">
+          <p class="hero-slogan translatable" id="heroSlogan" style="margin: 0 auto; font-size: clamp(1rem, 2.2vw, 1.18rem); color: var(--navy-900); max-width: 760px;">
             አሠራሩ ለተማሪዎች ግልጽ የሆነ እና ተቋማዊ ቅርፅ ያለው MULSSA አብረን እንገንባ! ለአካዳሚክ ጥራት፣ ለተግባራዊ የህግ ሙያ እና በመረጃ ለተደገፈ የተማሪዎች መብት ጥበቃ።
           </p>
         </div>
@@ -1346,8 +1348,8 @@
 
   <footer class="site-footer">
     <div class="container">
-      <p id="footerOrg">MULSSA (የመቐለ ዩኒቨርሲቲ የህግ ተማሪዎች ማህበር) • የህግ ትምህርት ኮሌጅ</p>
-      <p id="footerCandidate">ቢንያም ተስፋይ ገብረስላሴ (Biniam Tesfay Gebreslase) • 2019 ዓ.ም.</p>
+      <p id="footerOrg">MULSSA (Mekelle University Law Students’ Association) • School of Law</p>
+      <p id="footerCandidate">Biniam Tesfay Gebreslase • 2019 E.C.</p>
     </div>
   </footer>
 
@@ -1356,7 +1358,7 @@
       const STORAGE_KEY = "mulssa_2019_torch_supporters_v2";
       const TORCH_LOCK_KEY = "mulssa_2019_torch_lit_lock_v1";
 
-      // Localized UI copy in Amharic and English with no em-dashes in visible copy or summaries
+      // Localized UI copy in Amharic and English
       const UI_COPY = {
         en: {
           htmlLang: "en",
@@ -1397,16 +1399,16 @@
           errInvalidYear: "Please select a valid academic year.",
           shareKicker: "Share with Your Friends",
           shareSectionTitle: "Summary Idea",
-          shareLead: "Copy this short election campaign message and share it with your Mekelle University law student friends 😁",
+          shareLead: "Copy this short election campaign message and share it with your Mekelle University law student friends.",
           summaryLabel: "Summary Idea",
           copySummaryBtn: "Copy Summary",
           nativeShareBtn: "Share",
-          copiedFeedback: "Campaign summary copied to clipboard.",
-          sharedFeedback: "Campaign summary shared.",
+          copiedFeedback: "Summary idea copied to clipboard.",
+          sharedFeedback: "Summary idea shared.",
           copyFallbackFeedback: "Summary ready to copy from the box above.",
-          footerOrg: "MULSSA (Mekelle University Law Students' Association) • School of Law",
-          footerCandidate: "Biniam Tesfay Gebreslase (ቢንያም ተስፋይ ገብረስላሴ) • 2019 E.C.",
-          summaryText: "Vote for Biniam, candidate for MULSSA President. Key focus areas: academic quality, exit exam preparation, opening the digital law library & peer tutorials; Moot Court, Mock Trial, Debate, programs actively engaging women students & public lectures; evidence-based protection of student rights, grievance committee & disability accessibility and computer renewal request; MULSSA Cup, 3rd-year Half-Life program & MULSSA Alumni connection... ✌️"
+          footerOrg: "MULSSA (Mekelle University Law Students’ Association) • School of Law",
+          footerCandidate: "Biniam Tesfay Gebreslase • 2019 E.C.",
+          summaryText: "Vote for Biniam, candidate for the 2019 E.C. MULSSA Presidency! His focus areas include raising academic quality, supporting Exit Exam preparation, launching the digital law library, offering regular peer tutorials, organizing Moot Court, Mock Trial, Debate, and Public Lectures, encouraging women students' participation, hosting the 3rd-year Half-Life program, and strengthening ties with MULSSA Alumni."
         },
         am: {
           htmlLang: "am",
@@ -1447,16 +1449,16 @@
           errInvalidYear: "እባክዎ ትክክለኛ የትምህርት ዓመት ይምረጡ።",
           shareKicker: "ለጓደኞችዎ ያጋሩ",
           shareSectionTitle: "ማጠቃለያ ሀሳብ",
-          shareLead: "ይህ አጭር የምርጫ ዘመቻ መልእክቴን ይቅዱና ለመቐለ ዩኒቨርሲቲ የህግ ተማሪዎች ጓደኞችዎን ያጋሩ 😁",
+          shareLead: "ይህ አጭር የምርጫ ዘመቻ መልእክቴን ይቅዱና ለመቐለ ዩኒቨርሲቲ የህግ ተማሪዎች ጓደኞችዎን ያጋሩ።",
           summaryLabel: "ማጠቃለያ ሀሳብ",
           copySummaryBtn: "ማጠቃለያ ይቅዱ",
           nativeShareBtn: "ያጋሩ",
           copiedFeedback: "ማጠቃለያ ሀሳብ ተቀድቷል።",
           sharedFeedback: "ማጠቃለያ ሀሳብ ተጋርቷል።",
           copyFallbackFeedback: "ከላይ ባለው ሳጥን ውስጥ ማጠቃለያውን መቅዳት ይችላሉ።",
-          footerOrg: "MULSSA (የመቐለ ዩኒቨርሲቲ የህግ ተማሪዎች ማህበር) • የህግ ትምህርት ኮሌጅ",
-          footerCandidate: "ቢንያም ተስፋይ ገብረስላሴ (Biniam Tesfay Gebreslase) • 2019 ዓ.ም.",
-          summaryText: "ለMULSSA ፕሬዚዳንትነት እጩ ተወዳዳሪ የሆነውን ቢንያምን ይምረጡ። ዋና ዋና የሚሰራቸው ሰራዎች፡- የአካዳሚክ ጥራት፣ Exit Exam ዝግጅት፣ የዲጂታል law library ማስከፈት እና tutorial መስጠት፤ Moot Court፣ Mock Trial፣ Debate፣ ሴት ተማሪዎችን በሚገባ ያሳተፉ ስራዎች፣ Public Lectures፤ በመረጃ የተደገፈ የተማሪዎች መብት ጥበቃ፣ ቅሬታ ኮሚቴ እና ለአካል ጉዳተኛ ተማሪዎች ተደራሽነትና የኮምፒውተር እድሳት ጥያቄ፣ MULSSA Cup፣ የ3ኛ ዓመት Half-Life ዝግጅት እና የMULSSA Alumni ግንኙነት... ✌️"
+          footerOrg: "MULSSA (የመቐለ ዩኒቨርሲቲ የሕግ ተማሪዎች ማኅበር) • የሕግ ትምህርት ኮሌጅ",
+          footerCandidate: "ቢንያም ተስፋይ ገብረስላሴ • 2019 ዓ.ም.",
+          summaryText: "ለ2019 ዓ.ም. የMULSSA ፕሬዚዳንትነት እጩ የሆነውን ቢንያምን ይምረጡ! የሥራ አቅጣጫዎቹም የአካዳሚክ ጥራትን ማሳደግ፣ ለExit Exam ዝግጅት ድጋፍ መስጠት፣ ዲጂታል የሕግ ቤተ-መጻሕፍትን ማስጀመር፣ ተደጋጋሚ Tutorial መስጠት፣ Moot Court፣ Mock Trial፣ Debate እና Public Lectures ማዘጋጀት፣ የሴት ተማሪዎችን ተሳትፎ ማበረታታት፣ የ3ኛ ዓመት Half-Life ፕሮግራም ማዘጋጀት እና ከMULSSA Alumni ጋር ያለውን ግንኙነት ማጠናከር ያካትታሉ።"
         }
       };
 
@@ -1467,20 +1469,20 @@
           numeral: "01",
           en: {
             title: "Academic Quality, Exit Exam & Law Library",
-            desc: "Strengthening academic preparation, library accessibility, and shared peer learning across the school.",
+            desc: "Strengthening reading resources, exam preparation, and a culture of peer support through institutional backing.",
             bullets: [
-              "24-hour and calendar-day law library access with improved seating, outlets, and quiet study space",
-              "Reopening the closed digital library and exit exam candidates' library alongside targeted course revisions",
-              "Peer tutorials led by upper-year students and gradual replacement of worn books and weak internet"
+              "Making the law library open 24 hours a day and on calendar holidays, while working to fix socket, space, and noise issues.",
+              "Reopening the currently closed digital library and the exit exam candidates' library.",
+              "Organizing peer tutorial programs led by 3rd, 4th, and 5th-year students, submitting requests to the school to replace worn books and improve internet service, and following up consistently."
             ]
           },
           am: {
             title: "የአካዳሚክ ጥራት፣ Exit Exam እና የህግ ቤተ-መጻሕፍት",
             desc: "የንባብ ግብዓቶችን፣ የፈተና ዝግጅትን እና እርስ በርስ የመረዳዳት ባህልን በተቋማዊ ድጋፍ ማጠናከር።",
             bullets: [
-              "የህግ ቤተ-መጻሕፍት ለ24 ሰዓት እና በካሌንደር ቀናት ክፍት እንዲሆን መሥራት። የሶኬት፣ የቦታና የጫጫታ ችግሮችን እንዲፈቱ መስራት",
-              "ተዘግቶ የሚገኘውን ዲጂታል ላይብረሪ እና የexit exam ተፈታኝ ተማሪዎች ላይብረሪ ማስጀመርና ብቃት ባላቸው መምህራን Tutorial እንዲሰጥ መጠየቅ",
-              "በ3ኛ፣ 4ኛ እና 5ኛ ዓመት ተማሪዎች የሚመራ tutorial እንዲሁም ያረጁ መጻሕፍትን እንዲተኩና የኢንተርኔት አገልግሎት እንዲሻሻል ምስራት"
+              "የህግ ቤተ-መጻሕፍት ለ24 ሰዓት እና በካሌንደር ቀናት ክፍት እንዲሆን ማድረግ። የሶኬት፣ የቦታና የጫጫታ ችግሮችንፕም እንዲፈቱ መስራት",
+              "ተዘግቶ የሚገኘውን የዲጂታል ላይብረሪ እና የexit exam ተፈታኝ ተማሪዎች ላይብረሪ ማስጀመር።",
+              "በ3ኛ፣ 4ኛ እና 5ኛ ዓመት ተማሪዎች የሚመሩ Tutorial ፕሮግራሞችን ማዘጋጀት፣ ያረጁ መጻሕፍት እንዲተኩ እና የኢንተርኔት አገልግሎት እንዲሻሻል ለኮሌጁ ጥያቄ ማቅረብና ተከታታይ ክትትል ማድረግ።"
             ]
           }
         },
@@ -1489,11 +1491,11 @@
           numeral: "02",
           en: {
             title: "Practical Legal Skills, Clubs & Women's Participation",
-            desc: "Turning classroom doctrine into real advocacy, communication mastery, mentorship, and practice placements.",
+            desc: "Turning theoretical education into practical legal experience, speaking, and writing competence.",
             bullets: [
-              "Monthly faculty- and practitioner-reviewed Moot Court, Mock Trial, and Debate competitions",
-              "Launching the Lawyers' English and Communication Club for legal writing, public speaking, and confidence",
-              "Structured internship and externship links, public lectures, and targeted empowerment for women law students"
+              "Holding monthly Moot Court, Mock Trial, and Debate sessions reviewed by instructors and practitioners, not just once a year.",
+              "Establishing the Lawyers' English and Communication Club to develop legal writing, public speaking, and debate skills.",
+              "Internship and 5th-year externship linkages, public lectures, and empowerment and experience-sharing forums actively engaging women students."
             ]
           },
           am: {
@@ -1511,11 +1513,11 @@
           numeral: "03",
           en: {
             title: "Evidence-Based Student Rights & Accessibility",
-            desc: "Protecting student rights through documented procedures, dignified accessibility, and inclusive decisions.",
+            desc: "Protecting student rights through documentation and institutional procedures rather than emotion, ensuring accessibility, and broadening participation.",
             bullets: [
-              "Documented academic and administrative grievance committee for grading, score delays, discipline, and services",
-              "Accessible library, and persuasive request for the upgraded of computers for students with disabilities",
-              "Student-centered decision-making that brings broad student input into association priorities"
+              "A grievance committee where exam grading, results, discipline, and service complaints are documented and resolved through legal and peaceful channels.",
+              "Accessible services for students with disabilities and requesting the replacement of outdated computers in the law library.",
+              "A transparent process that incorporates student ideas and participation in the association's major decisions and directions."
             ]
           },
           am: {
@@ -1533,19 +1535,19 @@
           numeral: "04",
           en: {
             title: "External Relations, Social Life & Alumni",
-            desc: "Connecting students across universities, alumni networks, and campus traditions that build lasting unity.",
+            desc: "Building lasting connections and unity with other universities and former students.",
             bullets: [
-              "Inter-university law student ties across Tigray and Ethiopia for joint debates, exchanges, and competitions",
-              "MULSSA Cup sports tournament, community legal awareness, and well go and welcome programs",
-              "3rd-year Half-Life celebration, sustainable fundraising, and strong MULSSA Alumni engagement"
+              "Joint debates, competitions, and experience-sharing with law student associations across Ethiopian and Tigray universities.",
+              "Organizing the MULSSA Cup sports tournament as well as welcome and farewell programs for incoming and graduating students.",
+              "Hosting the 3rd-year Half-Life program, strengthening financial capacity, and building professional and experience-sharing ties with MULSSA Alumni."
             ]
           },
           am: {
             title: "የውጭ ትስስር፣ ማህበራዊ ሕይወት እና Alumni",
-            desc: "ከሌሎች ዩኒቨርሲቲዎች፣ ከቀድሞ ተማሪዎችና በግቢ ውስጥ ካሉ ማህበራዊ መድረኮች ጋር ዘላቂ ትስስርና አንድነት መፍጠር።",
+            desc: "ከሌሎች ዩኒቨርሲቲዎችና ከቀድሞ ተማሪዎች ጋር ዘላቂ ትስስርና አንድነት መፍጠር።",
             bullets: [
               "ከሌሎች የኢትዮጵያና የትግራይ ዩኒቨርሲቲዎች የህግ ተማሪዎች ማህበራት ጋር የጋራ ክርክር፣ ውድድርና የልምድ ልውውጥ",
-              "የMULSSA Cup ስፖርታዊ ውድድር፣ የማህበረሰብ ንቃተ-ህግ አገልግሎት እንዲሁም የአዲስ ገቢና የተመራቂዎች መሸኛ መድረኮች",
+              "የMULSSA Cup ስፖርታዊ ውድድርና እንዲሁም ለአዲስ ገቢና ለተመራቂ ተማሪዎች የአቀባበልና የሽኝት ፕሮግራሞች ማዘጋጀት።",
               "የ3ኛ ዓመት Half-Life ፕሮግራም፣ የፋይናንስ አቅም ማጠናከር እና ከMULSSA Alumni ጋር የሙያና የልምድ ትስስር"
             ]
           }
@@ -1583,7 +1585,7 @@
           },
           am: {
             title: "የአመራር መርሆች",
-            desc: "አመራር በተጠያቂነት፣ በግልጽነት፣ ሌሎችን በማዳመጥና በማገልገል መመራት እንዳለበት አምናለሁ።"
+            desc: "አመራር በተጠያቂነትና በግልጽነት የሚመራ፣ ሌሎችን በማዳመጥና በማገልገል ላይ የተመሠረተ መሆን እንዳለበት አምናለሁ።"
           }
         },
         {
@@ -1629,8 +1631,7 @@
             title: "የግል ፍላጎቶችና የማወቅ ጉጉት",
             desc: "ማንበብን፣ መጻፍንና አዳዲስ ሀሳቦችን ማሰስን እወዳለሁ። አዳዲስ ነገሮችን ለመማር እና ለማወቅ ከፍተኛ ፍላጎት አለኝ።"
           }
-        },
-
+        }
       ];
 
       let currentLang = "am";
