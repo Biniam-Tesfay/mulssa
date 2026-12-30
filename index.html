@@ -1041,6 +1041,74 @@
       min-height: 24px;
     }
 
+    /* Contact Section */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 14px;
+    }
+
+    @media (min-width: 640px) {
+      .contact-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 18px;
+      }
+    }
+
+    .contact-card {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      background: #ffffff;
+      border: 1px solid var(--border-subtle);
+      border-top: 3px solid var(--gold-400);
+      border-radius: var(--radius-md);
+      padding: 18px 20px;
+      text-decoration: none;
+      color: var(--navy-900);
+      box-shadow: var(--shadow-card);
+      transition: border-color var(--transition), transform var(--transition);
+    }
+
+    .contact-card:hover {
+      border-color: var(--border-strong);
+      transform: translateY(-2px);
+    }
+
+    .contact-icon {
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      background: var(--gold-soft);
+      border: 1px solid var(--border-strong);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.2rem;
+      flex-shrink: 0;
+    }
+
+    .contact-info {
+      display: flex;
+      flex-direction: column;
+      min-width: 0;
+    }
+
+    .contact-label {
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--gold-300);
+      margin-bottom: 2px;
+    }
+
+    .contact-value {
+      font-family: "Plus Jakarta Sans", sans-serif;
+      font-size: 0.96rem;
+      font-weight: 700;
+      color: var(--navy-900);
+      word-break: break-all;
+    }
+
     /* Footer */
     .site-footer {
       padding: 28px 0 44px;
@@ -1340,6 +1408,37 @@
       </div>
     </section>
 
+    <!-- Contact Section -->
+    <section class="section" id="contact" aria-labelledby="contactSectionTitle">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker translatable" id="contactKicker">ያግኙን</span>
+          <h2 class="section-title translatable" id="contactSectionTitle">ቀጥታ ያግኙኝ</h2>
+          <p class="section-lead translatable" id="contactLead">
+            ጥያቄ፣ አስተያየት ወይም ሀሳብ ካሎት በስልክ ወይም በኢሜል በቀጥታ ያግኙኝ።
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <a href="tel:+251936822082" class="contact-card">
+            <span class="contact-icon" aria-hidden="true">📞</span>
+            <span class="contact-info">
+              <span class="contact-label translatable" id="contactPhoneLabel">ስልክ / ቴሌግራም</span>
+              <span class="contact-value">+251 93 682 2082</span>
+            </span>
+          </a>
+
+          <a href="mailto:Biniamtesfaymu@gmail.com" class="contact-card">
+            <span class="contact-icon" aria-hidden="true">✉️</span>
+            <span class="contact-info">
+              <span class="contact-label translatable" id="contactEmailLabel">ኢሜል</span>
+              <span class="contact-value">Biniamtesfaymu@gmail.com</span>
+            </span>
+          </a>
+        </div>
+      </div>
+    </section>
+
     <!-- Closing Slogan Banner -->
     <section class="section" style="padding: 34px 0; text-align: center; border-bottom: 0;">
       <div class="container">
@@ -1412,6 +1511,11 @@
           copiedFeedback: "Summary idea copied to clipboard.",
           sharedFeedback: "Summary idea shared.",
           copyFallbackFeedback: "Summary ready to copy from the box above.",
+          contactKicker: "Get in Touch",
+          contactSectionTitle: "Contact Me Directly",
+          contactLead: "If you have questions, feedback, or suggestions, feel free to reach out by phone or email.",
+          contactPhoneLabel: "Phone / Telegram",
+          contactEmailLabel: "Email",
           footerOrg: "MULSSA (Mekelle University Law Students’ Association) • School of Law",
           footerCandidate: "Biniam Tesfay Gebreslase • 2019 E.C.",
           summaryText: "Vote for Biniam, candidate for the 2019 E.C. MULSSA Presidency! His focus areas include raising academic quality, supporting Exit Exam preparation, launching the digital law library, offering regular peer tutorials, organizing Moot Court, Mock Trial, Debate, and Public Lectures, encouraging women students' participation, hosting the 3rd-year Half-Life program, and strengthening ties with MULSSA Alumni."
@@ -1462,6 +1566,11 @@
           copiedFeedback: "ማጠቃለያ ሀሳብ ተቀድቷል።",
           sharedFeedback: "ማጠቃለያ ሀሳብ ተጋርቷል።",
           copyFallbackFeedback: "ከላይ ባለው ሳጥን ውስጥ ማጠቃለያውን መቅዳት ይችላሉ።",
+          contactKicker: "ያግኙን",
+          contactSectionTitle: "ቀጥታ ያግኙኝ",
+          contactLead: "ጥያቄ፣ አስተያየት ወይም ሀሳብ ካሎት በስልክ ወይም በኢሜል በቀጥታ ያግኙኝ።",
+          contactPhoneLabel: "ስልክ / ቴሌግራም",
+          contactEmailLabel: "ኢሜል",
           footerOrg: "MULSSA (የመቐለ ዩኒቨርሲቲ የሕግ ተማሪዎች ማኅበር) • የሕግ ትምህርት ኮሌጅ",
           footerCandidate: "ቢንያም ተስፋይ ገብረስላሴ • 2019 ዓ.ም.",
           summaryText: "ለ2019 ዓ.ም. የMULSSA ፕሬዚዳንትነት እጩ የሆነውን ቢንያምን ይምረጡ! የሥራ አቅጣጫዎቹም የአካዳሚክ ጥራትን ማሳደግ፣ ለExit Exam ዝግጅት ድጋፍ መስጠት፣ ዲጂታል የሕግ ቤተ-መጻሕፍትን ማስጀመር፣ ተደጋጋሚ Tutorial መስጠት፣ Moot Court፣ Mock Trial፣ Debate እና Public Lectures ማዘጋጀት፣ የሴት ተማሪዎችን ተሳትፎ ማበረታታት፣ የ3ኛ ዓመት Half-Life ፕሮግራም ማዘጋጀት እና ከMULSSA Alumni ጋር ያለውን ግንኙነት ማጠናከር ያካትታሉ።"
@@ -2065,6 +2174,12 @@
         document.getElementById("nativeShareBtn").textContent = copy.nativeShareBtn;
         document.getElementById("shareFeedback").textContent = "";
         document.getElementById("formError").textContent = "";
+
+        document.getElementById("contactKicker").textContent = copy.contactKicker;
+        document.getElementById("contactSectionTitle").textContent = copy.contactSectionTitle;
+        document.getElementById("contactLead").textContent = copy.contactLead;
+        document.getElementById("contactPhoneLabel").textContent = copy.contactPhoneLabel;
+        document.getElementById("contactEmailLabel").textContent = copy.contactEmailLabel;
 
         document.getElementById("footerOrg").textContent = copy.footerOrg;
         document.getElementById("footerCandidate").textContent = copy.footerCandidate;
